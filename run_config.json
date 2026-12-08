@@ -1,0 +1,7 @@
+{
+  "chunk": 4,
+  "left": 128,
+  "steps": 1000,
+  "batch_sec": 200,
+  "seed": 0
+}

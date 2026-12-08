@@ -1,0 +1,21 @@
+{
+ "chunk": 4,
+ "left": 128,
+ "causality_max_diff": 0.0,
+ "stream_max_diff": 3.859400749206543e-06,
+ "same_tokens": 1.0,
+ "state_growth": 0.9998369807064463,
+ "latency_mean": 0.14893008675078862,
+ "wer": {
+  "golos": 0.15270833333333333,
+  "farfield": 0.32296740352191833,
+  "long": 0.3708462560921577
+ },
+ "wer_mean": 0.2821739976491365,
+ "gates": {
+  "causal": true,
+  "streamer": true,
+  "bounded state": true,
+  "latency <= 300 ms": true
+ }
+}

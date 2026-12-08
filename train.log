@@ -1,0 +1,13 @@
+/home/jovyan/khovar_back/speech/howardabd_speech_hw/train.py:65: UserWarning: torchaudio.functional.functional._rnnt_loss has been deprecated. This deprecation is part of a large refactoring effort to transition TorchAudio into a maintenance phase. Please see https://github.com/pytorch/audio/issues/3902 for more information. It will be removed from the 2.9 release. 
+  loss = torchaudio.functional.rnnt_loss(logits.float(), y.int(), enc_len.int(), y_len.int(),
+step 100 loss 7.933 lr 2.93e-04 audio 5.5 h  13 s
+step 200 loss 16.375 lr 2.71e-04 audio 11.0 h  23 s
+step 300 loss 4.228 lr 2.38e-04 audio 16.5 h  32 s
+step 400 loss 4.540 lr 1.96e-04 audio 22.0 h  41 s
+step 500 loss 4.926 lr 1.50e-04 audio 27.4 h  50 s
+step 600 loss 6.876 lr 1.04e-04 audio 32.9 h  60 s
+step 700 loss 4.152 lr 6.18e-05 audio 38.4 h  69 s
+step 800 loss 2.917 lr 2.86e-05 audio 43.9 h  77 s
+step 900 loss 3.809 lr 7.34e-06 audio 49.4 h  86 s
+step 1000 loss 6.667 lr 0.00e+00 audio 54.9 h  95 s
+dev WER 17.48%  (chunk 4, left 128)

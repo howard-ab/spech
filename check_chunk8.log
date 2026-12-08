@@ -1,0 +1,9 @@
+chunk 8 frames (320 ms), left context 128 frames
+1. causality: max change of frames that are complete before the cut 0.0e+00
+2. streamer: max|enc - masked enc| 3.6e-06, its tokens = greedy of its frames in 502/502 streams, state size end / at 40 s = 1.00
+3. latency: mean 216 ms over 1661 words
+4. WER golos: 12.62%
+4. WER farfield: 26.11%
+4. WER long: 30.75%
+gates: causal: OK, streamer: OK, bounded state: OK, latency <= 300 ms: OK
+mean WER 23.16%

@@ -1,0 +1,9 @@
+{
+  "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 16:50:00) [GCC 14.3.0]",
+  "executable": "/home/jovyan/khovar_back/speech/howardabd_speech_hw/.venv_speech/bin/python",
+  "torch": "2.8.0+cu128",
+  "torchaudio": "2.8.0+cu128",
+  "cuda_runtime": "12.8",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "rnnt_cuda_test": "passed"
+}
