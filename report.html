@@ -1,0 +1,45 @@
+<!doctype html><meta charset="utf-8"><style>body{font:15px/1.5 sans-serif;max-width:900px;margin:40px auto}pre{white-space:pre-wrap;background:#eee;padding:12px}</style><h1>AudioLLM: домашняя работа</h1><p>Архитектура: Whisper encoder → MLP-адаптер с subsampling → замороженная LLM. Веса Whisper и LLM заморожены при переобучении; обучается только адаптер.</p><h2>Генерация QA</h2><p>Принято 100 примеров. Вопрос генерируется по транскрипции; ответ — отдельным вызовом по вопросу и транскрипции. Применяется простая фильтрация формата и отказов; она не гарантирует фактическую корректность.</p><pre>[
+  {
+    &quot;audio_path&quot;: &quot;/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0000.flac&quot;,
+    &quot;transcript&quot;: &quot;MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL&quot;,
+    &quot;question&quot;: &quot;What is Mister Quilter&#x27;s role according to the given text?&quot;,
+    &quot;answer&quot;: &quot;Apostle of the Middle Classes&quot;
+  },
+  {
+    &quot;audio_path&quot;: &quot;/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0001.flac&quot;,
+    &quot;transcript&quot;: &quot;NOR IS MISTER QUILTER&#x27;S MANNER LESS INTERESTING THAN HIS MATTER&quot;,
+    &quot;question&quot;: &quot;What does Mister Quilter&#x27;s manner suggest about his matter?&quot;,
+    &quot;answer&quot;: &quot;Less interesting&quot;
+  },
+  {
+    &quot;audio_path&quot;: &quot;/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0002.flac&quot;,
+    &quot;transcript&quot;: &quot;HE TELLS US THAT AT THIS FESTIVE SEASON OF THE YEAR WITH CHRISTMAS AND ROAST BEEF LOOMING BEFORE US SIMILES DRAWN FROM EATING AND ITS RESULTS OCCUR MOST READILY TO THE MIND&quot;,
+    &quot;question&quot;: &quot;What does the speaker suggest about the connection between eating and festive celebrations?&quot;,
+    &quot;answer&quot;: &quot;The speaker suggests a strong connection, with eating being closely linked to festive celebrations like Christmas and Roast Beef.&quot;
+  }
+]</pre><h2>Тесты вставки эмбеддингов</h2><pre>{
+  &quot;official_tests_passed&quot;: 5,
+  &quot;extra_checks&quot;: &quot;variable placeholders, padding, gradients, expanded mask, adapter subsampling passed&quot;
+}</pre><h2>Переобучение 10 примеров</h2><pre>{
+  &quot;best_loss&quot;: 0.1227019801735878,
+  &quot;steps&quot;: 20,
+  &quot;num_samples&quot;: 10,
+  &quot;target_reached&quot;: true
+}</pre><h2>Генерация на выданных аудио</h2><pre>[
+  {
+    &quot;audio_path&quot;: &quot;gagarin_eng.mp3&quot;,
+    &quot;answer&quot;: &quot;Gagarin flew into space on April 12, 1961.&quot;
+  },
+  {
+    &quot;audio_path&quot;: &quot;gagarin.mp3&quot;,
+    &quot;answer&quot;: &quot;Gagarin flew into space in 1961.&quot;
+  }
+]</pre><h2>MMLU-Speech</h2><pre>{
+  &quot;accuracy&quot;: 0.4672727272727273,
+  &quot;correct&quot;: 257,
+  &quot;evaluated&quot;: 550,
+  &quot;total&quot;: 550,
+  &quot;category&quot;: &quot;high_school_psychology&quot;,
+  &quot;full_subset&quot;: true,
+  &quot;completed&quot;: true
+}</pre><img style="max-width:650px" src="results/overfit_loss.png"><h2>Метод оценки</h2><p>Вход содержит только аудио и инструкцию. После Answer: оцениваются варианты « A», « B», « C», « D». Для многотокенного варианта суммируются условные log-probabilities всей последовательности. Gold answer используется только после получения prediction. Full subset означает всю доступную категорию, иначе размер ограничен CLI и это явно отражено в метриках.</p><p>Значения loss &lt; 0.2 и accuracy &gt; 0.4 считаются достигнутыми только при наличии соответствующих фактических метрик.</p>

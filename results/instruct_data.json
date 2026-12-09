@@ -1,0 +1,602 @@
+[
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0000.flac",
+    "transcript": "MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL",
+    "question": "What is Mister Quilter's role according to the given text?",
+    "answer": "Apostle of the Middle Classes"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0001.flac",
+    "transcript": "NOR IS MISTER QUILTER'S MANNER LESS INTERESTING THAN HIS MATTER",
+    "question": "What does Mister Quilter's manner suggest about his matter?",
+    "answer": "Less interesting"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0002.flac",
+    "transcript": "HE TELLS US THAT AT THIS FESTIVE SEASON OF THE YEAR WITH CHRISTMAS AND ROAST BEEF LOOMING BEFORE US SIMILES DRAWN FROM EATING AND ITS RESULTS OCCUR MOST READILY TO THE MIND",
+    "question": "What does the speaker suggest about the connection between eating and festive celebrations?",
+    "answer": "The speaker suggests a strong connection, with eating being closely linked to festive celebrations like Christmas and Roast Beef."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0003.flac",
+    "transcript": "HE HAS GRAVE DOUBTS WHETHER SIR FREDERICK LEIGHTON'S WORK IS REALLY GREEK AFTER ALL AND CAN DISCOVER IN IT BUT LITTLE OF ROCKY ITHACA",
+    "question": "What does Sir Frederick Leighton doubt about his work?",
+    "answer": "Whether his work is really Greek after all, discovering little of Rocky Ithaca."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0004.flac",
+    "transcript": "LINNELL'S PICTURES ARE A SORT OF UP GUARDS AND AT EM PAINTINGS AND MASON'S EXQUISITE IDYLLS ARE AS NATIONAL AS A JINGO POEM MISTER BIRKET FOSTER'S LANDSCAPES SMILE AT ONE MUCH IN THE SAME WAY THAT MISTER CARKER USED TO FLASH HIS TEETH AND MISTER JOHN COLLIER GIVES HIS SITTER A CHEERFUL SLAP ON THE BACK BEFORE HE SAYS LIKE A SHAMPOOER IN A TURKISH BATH NEXT MAN",
+    "question": "What is the similarity between Linnell's pictures and Mason's idylls?",
+    "answer": "National"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0005.flac",
+    "transcript": "IT IS OBVIOUSLY UNNECESSARY FOR US TO POINT OUT HOW LUMINOUS THESE CRITICISMS ARE HOW DELICATE IN EXPRESSION",
+    "question": "How do critics' expressions of opinion appear to you?",
+    "answer": "Luminous and delicate in expression."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0006.flac",
+    "transcript": "ON THE GENERAL PRINCIPLES OF ART MISTER QUILTER WRITES WITH EQUAL LUCIDITY",
+    "question": "What does Mister Quilter's writing style indicate about his approach to art principles?",
+    "answer": "Equal lucidity indicates a clear and straightforward approach to explaining art principles."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0007.flac",
+    "transcript": "PAINTING HE TELLS US IS OF A DIFFERENT QUALITY TO MATHEMATICS AND FINISH IN ART IS ADDING MORE FACT",
+    "question": "What does the painting he tells us suggest about quality compared to mathematics?",
+    "answer": "Quality is different in art compared to mathematics, with adding more factors in art."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0008.flac",
+    "transcript": "AS FOR ETCHINGS THEY ARE OF TWO KINDS BRITISH AND FOREIGN",
+    "question": "What are the two types of etchings mentioned in the given text?",
+    "answer": "British and foreign"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0009.flac",
+    "transcript": "HE LAMENTS MOST BITTERLY THE DIVORCE THAT HAS BEEN MADE BETWEEN DECORATIVE ART AND WHAT WE USUALLY CALL PICTURES MAKES THE CUSTOMARY APPEAL TO THE LAST JUDGMENT AND REMINDS US THAT IN THE GREAT DAYS OF ART MICHAEL ANGELO WAS THE FURNISHING UPHOLSTERER",
+    "question": "What was Michaelangelo known for in art?",
+    "answer": "furnishing upholsterer"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0010.flac",
+    "transcript": "NEAR THE FIRE AND THE ORNAMENTS FRED BROUGHT HOME FROM INDIA ON THE MANTEL BOARD",
+    "question": "What did Fred bring home from India that he displayed on the mantel board?",
+    "answer": "ornaments"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0011.flac",
+    "transcript": "IN FACT HE IS QUITE SEVERE ON MISTER RUSKIN FOR NOT RECOGNISING THAT A PICTURE SHOULD DENOTE THE FRAILTY OF MAN AND REMARKS WITH PLEASING COURTESY AND FELICITOUS GRACE THAT MANY PHASES OF FEELING",
+    "question": "What did Mr. Ruskin criticize about a picture?",
+    "answer": "Not recognizing the frailty of man"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0012.flac",
+    "transcript": "ONLY UNFORTUNATELY HIS OWN WORK NEVER DOES GET GOOD",
+    "question": "What is the speaker's opinion on their own work?",
+    "answer": "The speaker's opinion on their own work is negative, as indicated by \"ONLY UNFORTUNATELY HIS OWN WORK NEVER DOES GET GOOD.\""
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0013.flac",
+    "transcript": "MISTER QUILTER HAS MISSED HIS CHANCE FOR HE HAS FAILED EVEN TO MAKE HIMSELF THE TUPPER OF PAINTING",
+    "question": "What is Mister Quilter's current status regarding his painting?",
+    "answer": "Failed to make himself the top of painting"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/128104/1272-128104-0014.flac",
+    "transcript": "BY HARRY QUILTER M A",
+    "question": "What is Harry Quilter's profession?",
+    "answer": "Writer"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0000.flac",
+    "transcript": "BECAUSE YOU WERE SLEEPING INSTEAD OF CONQUERING THE LOVELY ROSE PRINCESS HAS BECOME A FIDDLE WITHOUT A BOW WHILE POOR SHAGGY SITS THERE A COOING DOVE",
+    "question": "What is the title of the poem?",
+    "answer": "The Rose Princess"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0001.flac",
+    "transcript": "HE HAS GONE AND GONE FOR GOOD ANSWERED POLYCHROME WHO HAD MANAGED TO SQUEEZE INTO THE ROOM BESIDE THE DRAGON AND HAD WITNESSED THE OCCURRENCES WITH MUCH INTEREST",
+    "question": "What did Polychrome witness that led to his interest?",
+    "answer": "Dragon's disappearance"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0002.flac",
+    "transcript": "I HAVE REMAINED A PRISONER ONLY BECAUSE I WISHED TO BE ONE AND WITH THIS HE STEPPED FORWARD AND BURST THE STOUT CHAINS AS EASILY AS IF THEY HAD BEEN THREADS",
+    "question": "Why did the person remain a prisoner?",
+    "answer": "Because he wished to be one."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0003.flac",
+    "transcript": "THE LITTLE GIRL HAD BEEN ASLEEP BUT SHE HEARD THE RAPS AND OPENED THE DOOR",
+    "question": "What did the little girl do when she heard the raps?",
+    "answer": "She opened the door."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0004.flac",
+    "transcript": "THE KING HAS FLED IN DISGRACE AND YOUR FRIENDS ARE ASKING FOR YOU",
+    "question": "What is the current situation regarding the King's status and your friends' request?",
+    "answer": "King has fled, friends are asking for you."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0005.flac",
+    "transcript": "I BEGGED RUGGEDO LONG AGO TO SEND HIM AWAY BUT HE WOULD NOT DO SO",
+    "question": "Why did the person ask Rugedo to send someone away?",
+    "answer": "to send him away"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0006.flac",
+    "transcript": "I ALSO OFFERED TO HELP YOUR BROTHER TO ESCAPE BUT HE WOULD NOT GO",
+    "question": "Did the person offer to help the brother escape?",
+    "answer": "Yes"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0007.flac",
+    "transcript": "HE EATS AND SLEEPS VERY STEADILY REPLIED THE NEW KING",
+    "question": "How does the new king describe his own habits?",
+    "answer": "Eats and sleeps very steadily."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0008.flac",
+    "transcript": "I HOPE HE DOESN'T WORK TOO HARD SAID SHAGGY",
+    "question": "What does Shaggy hope about someone's work?",
+    "answer": "He doesn't work too hard."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0009.flac",
+    "transcript": "HE DOESN'T WORK AT ALL",
+    "question": "Does he have any job or income?",
+    "answer": "No, he does not have a job or income."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0010.flac",
+    "transcript": "IN FACT THERE IS NOTHING HE CAN DO IN THESE DOMINIONS AS WELL AS OUR NOMES WHOSE NUMBERS ARE SO GREAT THAT IT WORRIES US TO KEEP THEM ALL BUSY",
+    "question": "What concerns the speaker about the nomes?",
+    "answer": "Keeping them all busy"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0011.flac",
+    "transcript": "NOT EXACTLY RETURNED KALIKO",
+    "question": "What is the name of the person who was not returned?",
+    "answer": "Kaliko"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0012.flac",
+    "transcript": "WHERE IS MY BROTHER NOW",
+    "question": "Where is your brother currently located?",
+    "answer": "I'm sorry, but I cannot provide a specific location for your brother without more information about his current whereabouts. Please let me know if you have any additional details that might help locate him."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0013.flac",
+    "transcript": "INQUIRED SHAGGY IN THE METAL FOREST",
+    "question": "What is Shaggy's role or appearance in the Metal Forest?",
+    "answer": "Shaggy appears as a character in the Metal Forest, but his specific role isn't mentioned in the given text."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0014.flac",
+    "transcript": "WHERE IS THAT",
+    "question": "Where is that?",
+    "answer": "I'm sorry, but you didn't provide a specific location or object to ask about. Could you please give me more information?"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0015.flac",
+    "transcript": "THE METAL FOREST IS IN THE GREAT DOMED CAVERN THE LARGEST IN ALL OUR DOMINIONS REPLIED KALIKO",
+    "question": "What is the largest cavern in their dominions?",
+    "answer": "Great Domed Cavern"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0016.flac",
+    "transcript": "KALIKO HESITATED",
+    "question": "Why did Kaliko hesitate?",
+    "answer": "Because he was unsure of his decision."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0017.flac",
+    "transcript": "HOWEVER IF WE LOOK SHARP WE MAY BE ABLE TO DISCOVER ONE OF THESE SECRET WAYS",
+    "question": "How might looking sharp help in discovering secret ways?",
+    "answer": "Identifying hidden patterns or details"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0018.flac",
+    "transcript": "OH NO I'M QUITE SURE HE DIDN'T",
+    "question": "Did you hear that he didn't?",
+    "answer": "No, I'm not sure if he didn't."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0019.flac",
+    "transcript": "THAT'S FUNNY REMARKED BETSY THOUGHTFULLY",
+    "question": "What did Betty think about the funny remark?",
+    "answer": "Thoughtfully"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0020.flac",
+    "transcript": "I DON'T BELIEVE ANN KNEW ANY MAGIC OR SHE'D HAVE WORKED IT BEFORE",
+    "question": "Did Ann likely know about magic before attempting to work it?",
+    "answer": "No"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0021.flac",
+    "transcript": "I DO NOT KNOW CONFESSED SHAGGY",
+    "question": "What is Shaggy's real name?",
+    "answer": "Brett Boykins"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0022.flac",
+    "transcript": "TRUE AGREED KALIKO",
+    "question": "What is Kaliko's status based on the given information?",
+    "answer": "Not specified in the given information."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0023.flac",
+    "transcript": "KALIKO WENT TO THE BIG GONG AND POUNDED ON IT JUST AS RUGGEDO USED TO DO BUT NO ONE ANSWERED THE SUMMONS",
+    "question": "What did Kaliko do when he went to the big gong?",
+    "answer": "Pounded on it"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/135031/1272-135031-0024.flac",
+    "transcript": "HAVING RETURNED TO THE ROYAL CAVERN KALIKO FIRST POUNDED THE GONG AND THEN SAT IN THE THRONE WEARING RUGGEDO'S DISCARDED RUBY CROWN AND HOLDING IN HIS HAND THE SCEPTRE WHICH RUGGEDO HAD SO OFTEN THROWN AT HIS HEAD",
+    "question": "What was Rugedo's discarded ruby crown made of?",
+    "answer": "rubber"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0000.flac",
+    "transcript": "A MAN SAID TO THE UNIVERSE SIR I EXIST",
+    "question": "Did the man believe he existed?",
+    "answer": "Yes"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0001.flac",
+    "transcript": "SWEAT COVERED BRION'S BODY TRICKLING INTO THE TIGHT LOINCLOTH THAT WAS THE ONLY GARMENT HE WORE",
+    "question": "What was Brion wearing when he got sweaty?",
+    "answer": "tight loincloth"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0002.flac",
+    "transcript": "THE CUT ON HIS CHEST STILL DRIPPING BLOOD THE ACHE OF HIS OVERSTRAINED EYES EVEN THE SOARING ARENA AROUND HIM WITH THE THOUSANDS OF SPECTATORS WERE TRIVIALITIES NOT WORTH THINKING ABOUT",
+    "question": "What was the most significant event that occurred during the performance?",
+    "answer": "The most significant event that occurred during the performance was the cut on his chest still dripping blood, which caused immense pain to his overstrained eyes and overshadowed trivialities like the soaring arena with thousands of spectators."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0003.flac",
+    "transcript": "HIS INSTANT OF PANIC WAS FOLLOWED BY A SMALL SHARP BLOW HIGH ON HIS CHEST",
+    "question": "What did the person experience after their initial panic?",
+    "answer": "A small sharp blow high on his chest."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0004.flac",
+    "transcript": "ONE MINUTE A VOICE SAID AND THE TIME BUZZER SOUNDED",
+    "question": "What event occurred at one minute mark according to the given transcript?",
+    "answer": "The time buzzer sounded."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0005.flac",
+    "transcript": "A MINUTE IS NOT A VERY LARGE MEASURE OF TIME AND HIS BODY NEEDED EVERY FRACTION OF IT",
+    "question": "How long did his body need?",
+    "answer": "Every fraction of a minute."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0006.flac",
+    "transcript": "THE BUZZER'S WHIRR TRIGGERED HIS MUSCLES INTO COMPLETE RELAXATION",
+    "question": "What caused the person's muscles to relax completely?",
+    "answer": "The buzzer's whirr triggered his muscles into complete relaxation."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0007.flac",
+    "transcript": "ONLY HIS HEART AND LUNGS WORKED ON AT A STRONG MEASURED RATE",
+    "question": "What was wrong with the person described in the transcript?",
+    "answer": "Heart and lungs were not functioning properly."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0008.flac",
+    "transcript": "HE WAS IN REVERIE SLIDING ALONG THE BORDERS OF CONSCIOUSNESS",
+    "question": "What was the narrator experiencing?",
+    "answer": "The narrator was experiencing a state of reverie, sliding along the borders of consciousness."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0009.flac",
+    "transcript": "THE CONTESTANTS IN THE TWENTIES NEEDED UNDISTURBED REST THEREFORE NIGHTS IN THE DORMITORIES WERE AS QUIET AS DEATH",
+    "question": "What was the reason for the contestants needing undisturbed rest?",
+    "answer": "to avoid disturbances"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0010.flac",
+    "transcript": "PARTICULARLY SO ON THIS LAST NIGHT WHEN ONLY TWO OF THE LITTLE CUBICLES WERE OCCUPIED THE THOUSANDS OF OTHERS STANDING WITH DARK EMPTY DOORS",
+    "question": "How many people were standing with dark empty doors?",
+    "answer": "Thousands"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0011.flac",
+    "transcript": "THE OTHER VOICE SNAPPED WITH A HARSH URGENCY CLEARLY USED TO COMMAND",
+    "question": "What was the urgency indicated by THE OTHER VOICE's harsh command?",
+    "answer": "Clear and immediate action required."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0012.flac",
+    "transcript": "I'M HERE BECAUSE THE MATTER IS OF UTMOST IMPORTANCE AND BRANDD IS THE ONE I MUST SEE NOW STAND ASIDE",
+    "question": "What is the reason for your urgent meeting with Brand?",
+    "answer": "The matter is of utmost importance and you must see Brand now. Stand aside."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0013.flac",
+    "transcript": "THE TWENTIES",
+    "question": "What decade is being referred to in the given text?",
+    "answer": "Twenties"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0014.flac",
+    "transcript": "HE MUST HAVE DRAWN HIS GUN BECAUSE THE INTRUDER SAID QUICKLY PUT THAT AWAY YOU'RE BEING A FOOL OUT",
+    "question": "Why did the intruder instruct the person to put away their gun?",
+    "answer": "Because he must have drawn his gun."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0015.flac",
+    "transcript": "THERE WAS SILENCE THEN AND STILL WONDERING BRION WAS ONCE MORE ASLEEP",
+    "question": "What was Brion's state of mind after experiencing silence?",
+    "answer": "asleep"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0016.flac",
+    "transcript": "TEN SECONDS",
+    "question": "What is the duration mentioned in the given text?",
+    "answer": "Ten seconds"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0017.flac",
+    "transcript": "HE ASKED THE HANDLER WHO WAS KNEADING HIS ACHING MUSCLES",
+    "question": "Who was kneading his aching muscles?",
+    "answer": "The handler"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0018.flac",
+    "transcript": "A RED HAIRED MOUNTAIN OF A MAN WITH AN APPARENTLY INEXHAUSTIBLE STORE OF ENERGY",
+    "question": "What is the man's appearance based on the given description?",
+    "answer": "Red-haired, mountainous, and energetic."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0019.flac",
+    "transcript": "THERE COULD BE LITTLE ART IN THIS LAST AND FINAL ROUND OF FENCING",
+    "question": "What is the significance of mentioning \"little art\" in relation to fencing?",
+    "answer": "The phrase suggests that the final round of fencing may be less competitive or skilled compared to earlier rounds, implying a decline in quality or difficulty."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0020.flac",
+    "transcript": "JUST THRUST AND PARRY AND VICTORY TO THE STRONGER",
+    "question": "What is the key strategy mentioned in the given transcript?",
+    "answer": "Thrust and parry"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0021.flac",
+    "transcript": "EVERY MAN WHO ENTERED THE TWENTIES HAD HIS OWN TRAINING TRICKS",
+    "question": "What did people entering the 1920s have to offer?",
+    "answer": "Their own training tricks."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0022.flac",
+    "transcript": "THERE APPEARED TO BE AN IMMEDIATE ASSOCIATION WITH THE DEATH TRAUMA AS IF THE TWO WERE INEXTRICABLY LINKED INTO ONE",
+    "question": "How might the immediate association with death trauma be described?",
+    "answer": "Inextricably linked"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0023.flac",
+    "transcript": "THE STRENGTH THAT ENABLES SOMEONE IN A TRANCE TO HOLD HIS BODY STIFF AND UNSUPPORTED EXCEPT AT TWO POINTS THE HEAD AND HEELS",
+    "question": "What unique ability allows someone in a trance to maintain their body stiff and unsupported except at specific points?",
+    "answer": "Stiffness and support at head and heels."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0024.flac",
+    "transcript": "THIS IS PHYSICALLY IMPOSSIBLE WHEN CONSCIOUS",
+    "question": "What is physically impossible when someone is conscious?",
+    "answer": "Moving without a physical body"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0025.flac",
+    "transcript": "OTHERS HAD DIED BEFORE DURING THE TWENTIES AND DEATH DURING THE LAST ROUND WAS IN SOME WAYS EASIER THAN DEFEAT",
+    "question": "How did death during the last round compare to defeat?",
+    "answer": "Easier"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0026.flac",
+    "transcript": "BREATHING DEEPLY BRION SOFTLY SPOKE THE AUTO HYPNOTIC PHRASES THAT TRIGGERED THE PROCESS",
+    "question": "What did Breathing Deeply and Softly trigger?",
+    "answer": "The process of auto-hypnotic phrases."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0027.flac",
+    "transcript": "WHEN THE BUZZER SOUNDED HE PULLED HIS FOIL FROM HIS SECOND'S STARTLED GRASP AND RAN FORWARD",
+    "question": "What happened when the buzzer sounded?",
+    "answer": "He pulled his foil from his second's startled grasp and ran forward."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0028.flac",
+    "transcript": "IROLG LOOKED AMAZED AT THE SUDDEN FURY OF THE ATTACK THEN SMILED",
+    "question": "What emotion did IROLG express after witnessing the sudden fury of the attack?",
+    "answer": "amazement"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0029.flac",
+    "transcript": "HE THOUGHT IT WAS A LAST BURST OF ENERGY HE KNEW HOW CLOSE THEY BOTH WERE TO EXHAUSTION",
+    "question": "How did he feel about their exhaustion?",
+    "answer": "Anxious and concerned."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0030.flac",
+    "transcript": "BRION SAW SOMETHING CLOSE TO PANIC ON HIS OPPONENT'S FACE WHEN THE MAN FINALLY RECOGNIZED HIS ERROR",
+    "question": "What did Brion see on his opponent's face when he finally recognized his error?",
+    "answer": "Close to panic."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0031.flac",
+    "transcript": "A WAVE OF DESPAIR ROLLED OUT FROM IROLG BRION SENSED IT AND KNEW THE FIFTH POINT WAS HIS",
+    "question": "What did Irolg Brion sense and know about his fifth point?",
+    "answer": "A wave of despair rolled out from him, sensing it and knowing the fifth point was his."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1272/141231/1272-141231-0032.flac",
+    "transcript": "THEN THE POWERFUL TWIST THAT THRUST IT ASIDE IN AND UNDER THE GUARD",
+    "question": "What event caused a significant shift for something previously dominant?",
+    "answer": "The power of twist that overthrew it"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0000.flac",
+    "transcript": "HE HAD WRITTEN A NUMBER OF BOOKS HIMSELF AMONG THEM A HISTORY OF DANCING A HISTORY OF COSTUME A KEY TO SHAKESPEARE'S SONNETS A STUDY OF THE POETRY OF ERNEST DOWSON ET CETERA",
+    "question": "What is the author's list of books mentioned?",
+    "answer": "History of Dancing, History of Costume, Key to Shakespeare's Sonnets, Study of the Poetry of Ernest Dowson et cetera."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0001.flac",
+    "transcript": "HUGH'S WRITTEN A DELIGHTFUL PART FOR HER AND SHE'S QUITE INEXPRESSIBLE",
+    "question": "How did Hugh feel about her performance?",
+    "answer": "Delighted"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0002.flac",
+    "transcript": "I HAPPEN TO HAVE MAC CONNELL'S BOX FOR TONIGHT OR THERE'D BE NO CHANCE OF OUR GETTING PLACES",
+    "question": "What is Mac Connell's box?",
+    "answer": "A special gift or prize for a contest or event."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0003.flac",
+    "transcript": "ALEXANDER EXCLAIMED MILDLY",
+    "question": "What did Alexander say?",
+    "answer": "MILDLY"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0004.flac",
+    "transcript": "MYSELF I ALWAYS KNEW SHE HAD IT IN HER",
+    "question": "Did you know that she had it within her?",
+    "answer": "Yes, I always knew she had it within her."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0005.flac",
+    "transcript": "DO YOU KNOW ALEXANDER MAINHALL LOOKED WITH PERPLEXITY UP INTO THE TOP OF THE HANSOM AND RUBBED HIS PINK CHEEK WITH HIS GLOVED FINGER DO YOU KNOW I SOMETIMES THINK OF TAKING TO CRITICISM SERIOUSLY MYSELF",
+    "question": "Do you know Alexander Mainhall?",
+    "answer": "Yes, he looked perplexed and rubbed his pink cheek with a glove finger when looking up at Hansom's top."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0006.flac",
+    "transcript": "WHEN THEY ENTERED THE STAGE BOX ON THE LEFT THE FIRST ACT WAS WELL UNDER WAY THE SCENE BEING THE INTERIOR OF A CABIN IN THE SOUTH OF IRELAND",
+    "question": "What is the location of the scene described in the transcript?",
+    "answer": "South of Ireland"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0007.flac",
+    "transcript": "AS THEY SAT DOWN A BURST OF APPLAUSE DREW ALEXANDER'S ATTENTION TO THE STAGE",
+    "question": "What event caused Alexander's attention to be drawn to the stage?",
+    "answer": "Burst of applause"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0008.flac",
+    "transcript": "OF COURSE HILDA IS IRISH THE BURGOYNES HAVE BEEN STAGE PEOPLE FOR GENERATIONS AND SHE HAS THE IRISH VOICE",
+    "question": "What is the nationality of Hilda mentioned in the given text?",
+    "answer": "Irish"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0009.flac",
+    "transcript": "IT'S DELIGHTFUL TO HEAR IT IN A LONDON THEATRE",
+    "question": "What is the speaker's reaction to hearing something at a London theatre?",
+    "answer": "Delighted"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0010.flac",
+    "transcript": "WHEN SHE BEGAN TO DANCE BY WAY OF SHOWING THE GOSSOONS WHAT SHE HAD SEEN IN THE FAIRY RINGS AT NIGHT THE HOUSE BROKE INTO A PROLONGED UPROAR",
+    "question": "What event caused a prolonged uproar at the house?",
+    "answer": "Dancing by showing Gossowns what she saw in fairy rings at night"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0011.flac",
+    "transcript": "AFTER HER DANCE SHE WITHDREW FROM THE DIALOGUE AND RETREATED TO THE DITCH WALL BACK OF PHILLY'S BURROW WHERE SHE SAT SINGING THE RISING OF THE MOON AND MAKING A WREATH OF PRIMROSES FOR HER DONKEY",
+    "question": "What was the donkey's name mentioned in the text?",
+    "answer": "Phil's Burrow"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0012.flac",
+    "transcript": "MAC CONNELL LET ME INTRODUCE MISTER BARTLEY ALEXANDER",
+    "question": "Who is mentioned next after introducing Mr. Bartley Alexander?",
+    "answer": "MAC CONNELL LET ME INTRODUCE MISTER BARTLEY ALEXANDER"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0013.flac",
+    "transcript": "THE PLAYWRIGHT GAVE MAINHALL A CURIOUS LOOK OUT OF HIS DEEP SET FADED EYES AND MADE A WRY FACE",
+    "question": "What did the playwright observe about Mainhall?",
+    "answer": "Mainhall's deep set, faded eyes and wry face."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0014.flac",
+    "transcript": "HE NODDED CURTLY AND MADE FOR THE DOOR DODGING ACQUAINTANCES AS HE WENT",
+    "question": "Why did the person nod curtly and dodge acquaintances as they went?",
+    "answer": "To avoid confrontation or recognition."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0015.flac",
+    "transcript": "I DARE SAY IT'S QUITE TRUE THAT THERE'S NEVER BEEN ANY ONE ELSE",
+    "question": "What is the speaker referring to when they say \"I dare say it's quite true\"?",
+    "answer": "The speaker is referring to themselves."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0016.flac",
+    "transcript": "HE'S ANOTHER WHO'S AWFULLY KEEN ABOUT HER LET ME INTRODUCE YOU",
+    "question": "Who is \"HE\" referring to in the given transcript?",
+    "answer": "The speaker is introducing themselves."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0017.flac",
+    "transcript": "SIR HARRY TOWNE BOWED AND SAID THAT HE HAD MET MISTER ALEXANDER AND HIS WIFE IN TOKYO",
+    "question": "What did Sir Harry Townsend say about his meeting with Mister Alexander and his wife?",
+    "answer": "He met Mister Alexander and his wife in Tokyo."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0018.flac",
+    "transcript": "I SAY SIR HARRY THE LITTLE GIRL'S GOING FAMOUSLY TO NIGHT ISN'T SHE",
+    "question": "Who is referring to as \"SIR HARRY\" in the given text?",
+    "answer": "The Little Girl"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0019.flac",
+    "transcript": "THE FACT IS SHE'S FEELING RATHER SEEDY POOR CHILD",
+    "question": "How does the child's mood affect their behavior at school?",
+    "answer": "The child may become more withdrawn or disruptive at school due to feeling poor and unwell."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0020.flac",
+    "transcript": "A LITTLE ATTACK OF NERVES POSSIBLY",
+    "question": "What is likely causing the person's nervousness?",
+    "answer": "Possible attack of nerves"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0021.flac",
+    "transcript": "HE BOWED AS THE WARNING BELL RANG AND MAINHALL WHISPERED YOU KNOW LORD WESTMERE OF COURSE THE STOOPED MAN WITH THE LONG GRAY MUSTACHE TALKING TO LADY DOWLE",
+    "question": "What was the significance of the warning bell ringing and the stoop man's interaction with Lady Dowle?",
+    "answer": "The warning bell signaled an important event, likely a formal announcement or ceremony. The stoop man's interaction with Lady Dowle suggests he may have been part of a dignified social gathering or meeting."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0022.flac",
+    "transcript": "IN A MOMENT PEGGY WAS ON THE STAGE AGAIN AND ALEXANDER APPLAUDED VIGOROUSLY WITH THE REST",
+    "question": "How many people applauded vigorously when Peggy was on stage?",
+    "answer": "Alexander and the rest"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0023.flac",
+    "transcript": "IN THE HALF LIGHT HE LOOKED ABOUT AT THE STALLS AND BOXES AND SMILED A LITTLE CONSCIOUSLY RECALLING WITH AMUSEMENT SIR HARRY'S JUDICIAL FROWN",
+    "question": "What did the narrator smile at while looking around?",
+    "answer": "Stalls and boxes"
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0024.flac",
+    "transcript": "HE LEANED FORWARD AND BEAMED FELICITATIONS AS WARMLY AS MAINHALL HIMSELF WHEN AT THE END OF THE PLAY SHE CAME AGAIN AND AGAIN BEFORE THE CURTAIN PANTING A LITTLE AND FLUSHED HER EYES DANCING AND HER EAGER NERVOUS LITTLE MOUTH TREMULOUS WITH EXCITEMENT",
+    "question": "How did she appear after the play?",
+    "answer": "She appeared panting a little, flushed, her eyes dancing and her eager nervous little mouth trembling with excitement."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0025.flac",
+    "transcript": "ALL THE SAME HE LIFTED HIS GLASS HERE'S TO YOU LITTLE HILDA",
+    "question": "What does \"ALL THE SAME\" mean in this context?",
+    "answer": "Acknowledging someone's presence or contribution, often used to show respect or appreciation."
+  },
+  {
+    "audio_path": "/home/jovyan/khovar_back/hw3/data/LibriSpeech/dev-clean/1462/170138/1462-170138-0026.flac",
+    "transcript": "I'M GLAD SHE'S HELD HER OWN SINCE",
+    "question": "How has the speaker felt about their friend's recent accomplishments?",
+    "answer": "Pleased with her achievements."
+  }
+]

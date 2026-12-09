@@ -1,0 +1,10 @@
+[
+  {
+    "audio_path": "gagarin_eng.mp3",
+    "answer": "Gagarin flew into space on April 12, 1961."
+  },
+  {
+    "audio_path": "gagarin.mp3",
+    "answer": "Gagarin flew into space in 1961."
+  }
+]

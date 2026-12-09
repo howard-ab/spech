@@ -1,0 +1,4 @@
+{
+  "official_tests_passed": 5,
+  "extra_checks": "variable placeholders, padding, gradients, expanded mask, adapter subsampling passed"
+}
