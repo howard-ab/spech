@@ -1,0 +1,10 @@
+.venv*/
+.cache*/
+__pycache__/
+*.py[cod]
+data/
+*.zip
+*.mp3
+*.before_*.py
+run.log
+.DS_Store

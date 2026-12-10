@@ -1,0 +1,3302 @@
+[
+  {
+    "audio_path": "data/mmlu_psychology/5023.wav",
+    "answer": "C. achievement",
+    "category": "high_school_psychology",
+    "row_idx": 5023
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5024.wav",
+    "answer": "A. 0%",
+    "category": "high_school_psychology",
+    "row_idx": 5024
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5025.wav",
+    "answer": "B. Erikson's psychosocial stage theory",
+    "category": "high_school_psychology",
+    "row_idx": 5025
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5026.wav",
+    "answer": "B. crystallized intelligence",
+    "category": "high_school_psychology",
+    "row_idx": 5026
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5027.wav",
+    "answer": "C. binocular and monocular cues",
+    "category": "high_school_psychology",
+    "row_idx": 5027
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5028.wav",
+    "answer": "A. Messages are sent from the thalamus directly to the amygdala.",
+    "category": "high_school_psychology",
+    "row_idx": 5028
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5029.wav",
+    "answer": "A. too much curvature of the cornea and lens",
+    "category": "high_school_psychology",
+    "row_idx": 5029
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5030.wav",
+    "answer": "A. Changes must be made in the delivery of the core program.",
+    "category": "high_school_psychology",
+    "row_idx": 5030
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5031.wav",
+    "answer": "D. Hierarchy of needs",
+    "category": "high_school_psychology",
+    "row_idx": 5031
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5032.wav",
+    "answer": "D. the fundamental attribution error.",
+    "category": "high_school_psychology",
+    "row_idx": 5032
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5033.wav",
+    "answer": "B. a classroom test over a chapter in a textbook",
+    "category": "high_school_psychology",
+    "row_idx": 5033
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5034.wav",
+    "answer": "C. verbal, analytic, and mathematical",
+    "category": "high_school_psychology",
+    "row_idx": 5034
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5035.wav",
+    "answer": "D. bitter",
+    "category": "high_school_psychology",
+    "row_idx": 5035
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5036.wav",
+    "answer": "B. suffer from sterility as an adult.",
+    "category": "high_school_psychology",
+    "row_idx": 5036
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5037.wav",
+    "answer": "B. identifying and eliminating the causes of the consultee's difficulties in handling a problem",
+    "category": "high_school_psychology",
+    "row_idx": 5037
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5038.wav",
+    "answer": "D. They should hold the Nationally Certified School Psychologist credential or the state school psychologist credential.",
+    "category": "high_school_psychology",
+    "row_idx": 5038
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5039.wav",
+    "answer": "C. avoiding use of animals when computers are available",
+    "category": "high_school_psychology",
+    "row_idx": 5039
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5040.wav",
+    "answer": "C. cognitive",
+    "category": "high_school_psychology",
+    "row_idx": 5040
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5041.wav",
+    "answer": "D. an internal locus of control.",
+    "category": "high_school_psychology",
+    "row_idx": 5041
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5042.wav",
+    "answer": "D. it is impossible to prove a theory.",
+    "category": "high_school_psychology",
+    "row_idx": 5042
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5043.wav",
+    "answer": "A. measures what it purports to measure",
+    "category": "high_school_psychology",
+    "row_idx": 5043
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5044.wav",
+    "answer": "C. Intensity",
+    "category": "high_school_psychology",
+    "row_idx": 5044
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5045.wav",
+    "answer": "B. schizophrenia.",
+    "category": "high_school_psychology",
+    "row_idx": 5045
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5046.wav",
+    "answer": "C. hormones released in the womb",
+    "category": "high_school_psychology",
+    "row_idx": 5046
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5047.wav",
+    "answer": "B. Notify the parents in writing",
+    "category": "high_school_psychology",
+    "row_idx": 5047
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5048.wav",
+    "answer": "C. schools being held responsible for providing tests that do not discriminate on the basis of race",
+    "category": "high_school_psychology",
+    "row_idx": 5048
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5049.wav",
+    "answer": "A. at the beginning of the list",
+    "category": "high_school_psychology",
+    "row_idx": 5049
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5050.wav",
+    "answer": "A. variance",
+    "category": "high_school_psychology",
+    "row_idx": 5050
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5051.wav",
+    "answer": "D. die",
+    "category": "high_school_psychology",
+    "row_idx": 5051
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5052.wav",
+    "answer": "D. generalization",
+    "category": "high_school_psychology",
+    "row_idx": 5052
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5053.wav",
+    "answer": "A. social facilitation.",
+    "category": "high_school_psychology",
+    "row_idx": 5053
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5054.wav",
+    "answer": "D. refusing to return the boss' phone call after not getting the expected raise",
+    "category": "high_school_psychology",
+    "row_idx": 5054
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5055.wav",
+    "answer": "A. absolute threshold",
+    "category": "high_school_psychology",
+    "row_idx": 5055
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5056.wav",
+    "answer": "B. standardized",
+    "category": "high_school_psychology",
+    "row_idx": 5056
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5057.wav",
+    "answer": "A. Inferential statistics",
+    "category": "high_school_psychology",
+    "row_idx": 5057
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5058.wav",
+    "answer": "B. Allowing Mary to play with the blocks afterward if she remains in her seat throughout the assigned seat-work time",
+    "category": "high_school_psychology",
+    "row_idx": 5058
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5059.wav",
+    "answer": "A. prejudice",
+    "category": "high_school_psychology",
+    "row_idx": 5059
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5060.wav",
+    "answer": "D. cross-sectional",
+    "category": "high_school_psychology",
+    "row_idx": 5060
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5061.wav",
+    "answer": "D. systematic desensitization",
+    "category": "high_school_psychology",
+    "row_idx": 5061
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5062.wav",
+    "answer": "D. self-define principles that may or may not match the dominant morals of the times",
+    "category": "high_school_psychology",
+    "row_idx": 5062
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5063.wav",
+    "answer": "B. Cognitive",
+    "category": "high_school_psychology",
+    "row_idx": 5063
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5064.wav",
+    "answer": "A. high self-esteem",
+    "category": "high_school_psychology",
+    "row_idx": 5064
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5065.wav",
+    "answer": "D. move his left hand",
+    "category": "high_school_psychology",
+    "row_idx": 5065
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5066.wav",
+    "answer": "C. Taste",
+    "category": "high_school_psychology",
+    "row_idx": 5066
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5067.wav",
+    "answer": "C. The discrepancy between the student's English social language skills and reading skills is expected given the richer context in which social skills are acquired.",
+    "category": "high_school_psychology",
+    "row_idx": 5067
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5068.wav",
+    "answer": "B. regulating emotion.",
+    "category": "high_school_psychology",
+    "row_idx": 5068
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5069.wav",
+    "answer": "B. PKU (phenylketonuria)",
+    "category": "high_school_psychology",
+    "row_idx": 5069
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5070.wav",
+    "answer": "D. systematic desensitization",
+    "category": "high_school_psychology",
+    "row_idx": 5070
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5071.wav",
+    "answer": "A. brain lesions",
+    "category": "high_school_psychology",
+    "row_idx": 5071
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5072.wav",
+    "answer": "D. survey",
+    "category": "high_school_psychology",
+    "row_idx": 5072
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5073.wav",
+    "answer": "B. remembering how to tie a tie",
+    "category": "high_school_psychology",
+    "row_idx": 5073
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5074.wav",
+    "answer": "D. show that the manipulation of one variable invariably leads to predicted changes in another",
+    "category": "high_school_psychology",
+    "row_idx": 5074
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5075.wav",
+    "answer": "B. basilar membrane",
+    "category": "high_school_psychology",
+    "row_idx": 5075
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5076.wav",
+    "answer": "B. nausea and food or drink",
+    "category": "high_school_psychology",
+    "row_idx": 5076
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5077.wav",
+    "answer": "D. Implementing social skills training to teach Kerry appropriate replacement behaviors for hostile behaviors",
+    "category": "high_school_psychology",
+    "row_idx": 5077
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5078.wav",
+    "answer": "C. dissociative amnesia",
+    "category": "high_school_psychology",
+    "row_idx": 5078
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5079.wav",
+    "answer": "A. Behavior is under the control of external stimuli that either reinforce or punish actions, thereby affecting the likelihood of the occurrence of these behaviors.",
+    "category": "high_school_psychology",
+    "row_idx": 5079
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5080.wav",
+    "answer": "D. autism.",
+    "category": "high_school_psychology",
+    "row_idx": 5080
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5081.wav",
+    "answer": "B. critical periods",
+    "category": "high_school_psychology",
+    "row_idx": 5081
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5082.wav",
+    "answer": "D. dissociative",
+    "category": "high_school_psychology",
+    "row_idx": 5082
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5083.wav",
+    "answer": "B. peripheral nervous system.",
+    "category": "high_school_psychology",
+    "row_idx": 5083
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5084.wav",
+    "answer": "B. context",
+    "category": "high_school_psychology",
+    "row_idx": 5084
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5085.wav",
+    "answer": "C. failure to encode",
+    "category": "high_school_psychology",
+    "row_idx": 5085
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5086.wav",
+    "answer": "B. is in a positive mood when initially exposed to the words",
+    "category": "high_school_psychology",
+    "row_idx": 5086
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5087.wav",
+    "answer": "C. Training in study skills needs to include helping students to guide their own thinking to organize their own study behaviors and to use varied study approaches.",
+    "category": "high_school_psychology",
+    "row_idx": 5087
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5088.wav",
+    "answer": "A. phoneme.",
+    "category": "high_school_psychology",
+    "row_idx": 5088
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5089.wav",
+    "answer": "B. Correlation-it would be unethical to purposefully expose middle school students to bullying behaviors, so Professor Ek should examine variables that correlate with existing instances of online bullying.",
+    "category": "high_school_psychology",
+    "row_idx": 5089
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5090.wav",
+    "answer": "C. the creation of new medications.",
+    "category": "high_school_psychology",
+    "row_idx": 5090
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5091.wav",
+    "answer": "D. affiliation need",
+    "category": "high_school_psychology",
+    "row_idx": 5091
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5092.wav",
+    "answer": "A. olfactory receptors",
+    "category": "high_school_psychology",
+    "row_idx": 5092
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5093.wav",
+    "answer": "B. violet",
+    "category": "high_school_psychology",
+    "row_idx": 5093
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5094.wav",
+    "answer": "B. behaviorists",
+    "category": "high_school_psychology",
+    "row_idx": 5094
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5095.wav",
+    "answer": "C. conversion disorder",
+    "category": "high_school_psychology",
+    "row_idx": 5095
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5096.wav",
+    "answer": "B. nausea and food or drink",
+    "category": "high_school_psychology",
+    "row_idx": 5096
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5097.wav",
+    "answer": "A. the average score on that measure obtained by students in a given grade",
+    "category": "high_school_psychology",
+    "row_idx": 5097
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5098.wav",
+    "answer": "B. increase in salivation",
+    "category": "high_school_psychology",
+    "row_idx": 5098
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5099.wav",
+    "answer": "C. Event recording",
+    "category": "high_school_psychology",
+    "row_idx": 5099
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5100.wav",
+    "answer": "D. medulla",
+    "category": "high_school_psychology",
+    "row_idx": 5100
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5101.wav",
+    "answer": "B. hypothalamus",
+    "category": "high_school_psychology",
+    "row_idx": 5101
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5102.wav",
+    "answer": "A. naturalistic",
+    "category": "high_school_psychology",
+    "row_idx": 5102
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5103.wav",
+    "answer": "C. humanistic",
+    "category": "high_school_psychology",
+    "row_idx": 5103
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5104.wav",
+    "answer": "D. positive psychology",
+    "category": "high_school_psychology",
+    "row_idx": 5104
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5105.wav",
+    "answer": "D. social circumstances",
+    "category": "high_school_psychology",
+    "row_idx": 5105
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5106.wav",
+    "answer": "C. an external locus of control.",
+    "category": "high_school_psychology",
+    "row_idx": 5106
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5107.wav",
+    "answer": "A. the hypnagogic state",
+    "category": "high_school_psychology",
+    "row_idx": 5107
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5108.wav",
+    "answer": "C. III only",
+    "category": "high_school_psychology",
+    "row_idx": 5108
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5109.wav",
+    "answer": "A. The anxiety reaction of a woman who is driving on the highway for the first time after being involved in a major accident on that highway",
+    "category": "high_school_psychology",
+    "row_idx": 5109
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5110.wav",
+    "answer": "D. brain plasticity",
+    "category": "high_school_psychology",
+    "row_idx": 5110
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5111.wav",
+    "answer": "D. the sympathetic nervous system",
+    "category": "high_school_psychology",
+    "row_idx": 5111
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5112.wav",
+    "answer": "D. Apes have been able to use the words they know to express novel concepts.",
+    "category": "high_school_psychology",
+    "row_idx": 5112
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5113.wav",
+    "answer": "A. seasonal affective disorder",
+    "category": "high_school_psychology",
+    "row_idx": 5113
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5114.wav",
+    "answer": "A. paranoid schizophrenia",
+    "category": "high_school_psychology",
+    "row_idx": 5114
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5115.wav",
+    "answer": "D. Melatonin",
+    "category": "high_school_psychology",
+    "row_idx": 5115
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5116.wav",
+    "answer": "B. 8",
+    "category": "high_school_psychology",
+    "row_idx": 5116
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5117.wav",
+    "answer": "B. long-term potentiation",
+    "category": "high_school_psychology",
+    "row_idx": 5117
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5118.wav",
+    "answer": "D. humanistic",
+    "category": "high_school_psychology",
+    "row_idx": 5118
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5119.wav",
+    "answer": "D. telegraphic speech",
+    "category": "high_school_psychology",
+    "row_idx": 5119
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5120.wav",
+    "answer": "A. MMPI-2",
+    "category": "high_school_psychology",
+    "row_idx": 5120
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5121.wav",
+    "answer": "A. generalization",
+    "category": "high_school_psychology",
+    "row_idx": 5121
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5122.wav",
+    "answer": "C. energy and chemical",
+    "category": "high_school_psychology",
+    "row_idx": 5122
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5123.wav",
+    "answer": "C. Triadic",
+    "category": "high_school_psychology",
+    "row_idx": 5123
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5124.wav",
+    "answer": "C. Cathy Cooper, who is an empathic counselor who encourages clients through unconditional support to find their own path to better health and growth",
+    "category": "high_school_psychology",
+    "row_idx": 5124
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5125.wav",
+    "answer": "D. post-traumatic stress disorder",
+    "category": "high_school_psychology",
+    "row_idx": 5125
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5126.wav",
+    "answer": "D. hearing voices that are not actually there",
+    "category": "high_school_psychology",
+    "row_idx": 5126
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5127.wav",
+    "answer": "D. Twenty male members of each class from a cross-section of colleges and universities",
+    "category": "high_school_psychology",
+    "row_idx": 5127
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5128.wav",
+    "answer": "D. Establishing rapport to better understand the child's perspective on a problem",
+    "category": "high_school_psychology",
+    "row_idx": 5128
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5129.wav",
+    "answer": "D. measuring the test's reliability",
+    "category": "high_school_psychology",
+    "row_idx": 5129
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5130.wav",
+    "answer": "D. exhaustion",
+    "category": "high_school_psychology",
+    "row_idx": 5130
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5131.wav",
+    "answer": "C. confounding variables",
+    "category": "high_school_psychology",
+    "row_idx": 5131
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5132.wav",
+    "answer": "D. anterograde amnesia.",
+    "category": "high_school_psychology",
+    "row_idx": 5132
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5133.wav",
+    "answer": "B. Preoperational",
+    "category": "high_school_psychology",
+    "row_idx": 5133
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5134.wav",
+    "answer": "D. nightmare",
+    "category": "high_school_psychology",
+    "row_idx": 5134
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5135.wav",
+    "answer": "B. It was one of the first well-documented examples of a specific brain area being associated with a set of physical and emotional changes.",
+    "category": "high_school_psychology",
+    "row_idx": 5135
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5136.wav",
+    "answer": "D. Mania",
+    "category": "high_school_psychology",
+    "row_idx": 5136
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5137.wav",
+    "answer": "C. shape constancy",
+    "category": "high_school_psychology",
+    "row_idx": 5137
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5138.wav",
+    "answer": "A. the reconstructive nature of memory.",
+    "category": "high_school_psychology",
+    "row_idx": 5138
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5139.wav",
+    "answer": "C. 90",
+    "category": "high_school_psychology",
+    "row_idx": 5139
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5140.wav",
+    "answer": "B. behavioral perspective",
+    "category": "high_school_psychology",
+    "row_idx": 5140
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5141.wav",
+    "answer": "A. provide more retrieval cues",
+    "category": "high_school_psychology",
+    "row_idx": 5141
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5142.wav",
+    "answer": "B. psychology",
+    "category": "high_school_psychology",
+    "row_idx": 5142
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5143.wav",
+    "answer": "C. Ecological",
+    "category": "high_school_psychology",
+    "row_idx": 5143
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5144.wav",
+    "answer": "A. When we can't assimilate new information, we change our schemas through accommodation.",
+    "category": "high_school_psychology",
+    "row_idx": 5144
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5145.wav",
+    "answer": "D. language acquisition device",
+    "category": "high_school_psychology",
+    "row_idx": 5145
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5146.wav",
+    "answer": "D. vicarious learning",
+    "category": "high_school_psychology",
+    "row_idx": 5146
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5147.wav",
+    "answer": "A. tip-of-the-tongue phenomenon",
+    "category": "high_school_psychology",
+    "row_idx": 5147
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5148.wav",
+    "answer": "C. insist on administering only the most recent form of the test",
+    "category": "high_school_psychology",
+    "row_idx": 5148
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5149.wav",
+    "answer": "B. hindbrain and midbrain.",
+    "category": "high_school_psychology",
+    "row_idx": 5149
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5150.wav",
+    "answer": "D. temperament.",
+    "category": "high_school_psychology",
+    "row_idx": 5150
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5151.wav",
+    "answer": "D. Rods and cones; bipolar cells; ganglion cells; optic nerve",
+    "category": "high_school_psychology",
+    "row_idx": 5151
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5152.wav",
+    "answer": "C. eat a meal.",
+    "category": "high_school_psychology",
+    "row_idx": 5152
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5153.wav",
+    "answer": "D. linear perspective",
+    "category": "high_school_psychology",
+    "row_idx": 5153
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5154.wav",
+    "answer": "B. standardized",
+    "category": "high_school_psychology",
+    "row_idx": 5154
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5155.wav",
+    "answer": "D. no longer evokes the conditioned response",
+    "category": "high_school_psychology",
+    "row_idx": 5155
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5156.wav",
+    "answer": "D. difference threshold",
+    "category": "high_school_psychology",
+    "row_idx": 5156
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5157.wav",
+    "answer": "C. Pairing an unconditioned stimulus with a conditioned stimulus",
+    "category": "high_school_psychology",
+    "row_idx": 5157
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5158.wav",
+    "answer": "A. major depressive disorder.",
+    "category": "high_school_psychology",
+    "row_idx": 5158
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5159.wav",
+    "answer": "D. If a psychological attribute is genetically influenced, then identical twins are more likely to share this attribute than are fraternal twins and other siblings.",
+    "category": "high_school_psychology",
+    "row_idx": 5159
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5160.wav",
+    "answer": "D. Happiness, sadness, fear, anger, surprise, and disgust",
+    "category": "high_school_psychology",
+    "row_idx": 5160
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5161.wav",
+    "answer": "D. To what degree do inborn biological processes versus environmental events determine human behavior?",
+    "category": "high_school_psychology",
+    "row_idx": 5161
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5162.wav",
+    "answer": "D. I and II only",
+    "category": "high_school_psychology",
+    "row_idx": 5162
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5163.wav",
+    "answer": "A. Aaron, who suffers symptoms of disorganized schizophrenia",
+    "category": "high_school_psychology",
+    "row_idx": 5163
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5164.wav",
+    "answer": "B. a case study",
+    "category": "high_school_psychology",
+    "row_idx": 5164
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5165.wav",
+    "answer": "D. the availability heuristic",
+    "category": "high_school_psychology",
+    "row_idx": 5165
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5166.wav",
+    "answer": "C. observation and imitation of significant role models",
+    "category": "high_school_psychology",
+    "row_idx": 5166
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5167.wav",
+    "answer": "B. Schachter-Singer",
+    "category": "high_school_psychology",
+    "row_idx": 5167
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5168.wav",
+    "answer": "C. PET",
+    "category": "high_school_psychology",
+    "row_idx": 5168
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5169.wav",
+    "answer": "D. an expectation of what is coming following the conditioned stimulus",
+    "category": "high_school_psychology",
+    "row_idx": 5169
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5170.wav",
+    "answer": "B. two-factor theory",
+    "category": "high_school_psychology",
+    "row_idx": 5170
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5171.wav",
+    "answer": "C. pressure receptors",
+    "category": "high_school_psychology",
+    "row_idx": 5171
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5172.wav",
+    "answer": "D. continuous",
+    "category": "high_school_psychology",
+    "row_idx": 5172
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5173.wav",
+    "answer": "A. expectation",
+    "category": "high_school_psychology",
+    "row_idx": 5173
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5174.wav",
+    "answer": "C. an action potential occurs",
+    "category": "high_school_psychology",
+    "row_idx": 5174
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5175.wav",
+    "answer": "D. median",
+    "category": "high_school_psychology",
+    "row_idx": 5175
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5176.wav",
+    "answer": "D. morphemes",
+    "category": "high_school_psychology",
+    "row_idx": 5176
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5177.wav",
+    "answer": "B. sublimation",
+    "category": "high_school_psychology",
+    "row_idx": 5177
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5178.wav",
+    "answer": "D. hypothalamus",
+    "category": "high_school_psychology",
+    "row_idx": 5178
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5179.wav",
+    "answer": "C. syntax",
+    "category": "high_school_psychology",
+    "row_idx": 5179
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5180.wav",
+    "answer": "A. endorphins",
+    "category": "high_school_psychology",
+    "row_idx": 5180
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5181.wav",
+    "answer": "D. linear perspective",
+    "category": "high_school_psychology",
+    "row_idx": 5181
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5182.wav",
+    "answer": "D. that learning can occur via insight.",
+    "category": "high_school_psychology",
+    "row_idx": 5182
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5183.wav",
+    "answer": "C. concepts of conservation",
+    "category": "high_school_psychology",
+    "row_idx": 5183
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5184.wav",
+    "answer": "D. collect and focus sounds from the air",
+    "category": "high_school_psychology",
+    "row_idx": 5184
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5185.wav",
+    "answer": "D. Maintenance rehearsal",
+    "category": "high_school_psychology",
+    "row_idx": 5185
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5186.wav",
+    "answer": "C. balance",
+    "category": "high_school_psychology",
+    "row_idx": 5186
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5187.wav",
+    "answer": "A. list 1 only",
+    "category": "high_school_psychology",
+    "row_idx": 5187
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5188.wav",
+    "answer": "A. Eskimos have many words relating to snow",
+    "category": "high_school_psychology",
+    "row_idx": 5188
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5189.wav",
+    "answer": "B. negative punishment",
+    "category": "high_school_psychology",
+    "row_idx": 5189
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5190.wav",
+    "answer": "C. Group A would become more firmly entrenched, while Group B members would moderate their positions",
+    "category": "high_school_psychology",
+    "row_idx": 5190
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5191.wav",
+    "answer": "C. social learning theory",
+    "category": "high_school_psychology",
+    "row_idx": 5191
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5192.wav",
+    "answer": "A. superordinate goals",
+    "category": "high_school_psychology",
+    "row_idx": 5192
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5193.wav",
+    "answer": "C. Projection",
+    "category": "high_school_psychology",
+    "row_idx": 5193
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5194.wav",
+    "answer": "A. tolerance",
+    "category": "high_school_psychology",
+    "row_idx": 5194
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5195.wav",
+    "answer": "B. Preoperational",
+    "category": "high_school_psychology",
+    "row_idx": 5195
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5196.wav",
+    "answer": "B. two-factor theory",
+    "category": "high_school_psychology",
+    "row_idx": 5196
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5197.wav",
+    "answer": "A. acquisition trials",
+    "category": "high_school_psychology",
+    "row_idx": 5197
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5198.wav",
+    "answer": "D. Discrimination",
+    "category": "high_school_psychology",
+    "row_idx": 5198
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5199.wav",
+    "answer": "C. pituitary gland",
+    "category": "high_school_psychology",
+    "row_idx": 5199
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5200.wav",
+    "answer": "A. talking to a patient",
+    "category": "high_school_psychology",
+    "row_idx": 5200
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5201.wav",
+    "answer": "D. psychoanalytic",
+    "category": "high_school_psychology",
+    "row_idx": 5201
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5202.wav",
+    "answer": "B. three copies of chromosome 21",
+    "category": "high_school_psychology",
+    "row_idx": 5202
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5203.wav",
+    "answer": "C. hypothalamus",
+    "category": "high_school_psychology",
+    "row_idx": 5203
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5204.wav",
+    "answer": "D. experiencing a physical problem without a physical cause",
+    "category": "high_school_psychology",
+    "row_idx": 5204
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5205.wav",
+    "answer": "D. unfulfilled needs.",
+    "category": "high_school_psychology",
+    "row_idx": 5205
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5206.wav",
+    "answer": "D. assimilation.",
+    "category": "high_school_psychology",
+    "row_idx": 5206
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5207.wav",
+    "answer": "A. auditory transduction",
+    "category": "high_school_psychology",
+    "row_idx": 5207
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5208.wav",
+    "answer": "C. Broca's area",
+    "category": "high_school_psychology",
+    "row_idx": 5208
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5209.wav",
+    "answer": "D. proximity",
+    "category": "high_school_psychology",
+    "row_idx": 5209
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5210.wav",
+    "answer": "D. in-group bias",
+    "category": "high_school_psychology",
+    "row_idx": 5210
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5211.wav",
+    "answer": "B. acquisition",
+    "category": "high_school_psychology",
+    "row_idx": 5211
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5212.wav",
+    "answer": "D. major depressive disorder.",
+    "category": "high_school_psychology",
+    "row_idx": 5212
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5213.wav",
+    "answer": "B. Cognitive",
+    "category": "high_school_psychology",
+    "row_idx": 5213
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5214.wav",
+    "answer": "C. REM sleep",
+    "category": "high_school_psychology",
+    "row_idx": 5214
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5215.wav",
+    "answer": "A. Schizophrenia",
+    "category": "high_school_psychology",
+    "row_idx": 5215
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5216.wav",
+    "answer": "D. psychoanalyst",
+    "category": "high_school_psychology",
+    "row_idx": 5216
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5217.wav",
+    "answer": "A. Selye's general adaptation syndrome",
+    "category": "high_school_psychology",
+    "row_idx": 5217
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5218.wav",
+    "answer": "A. traits",
+    "category": "high_school_psychology",
+    "row_idx": 5218
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5219.wav",
+    "answer": "A. psychoanalyst",
+    "category": "high_school_psychology",
+    "row_idx": 5219
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5220.wav",
+    "answer": "C. shaping.",
+    "category": "high_school_psychology",
+    "row_idx": 5220
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5221.wav",
+    "answer": "A. humanistic",
+    "category": "high_school_psychology",
+    "row_idx": 5221
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5222.wav",
+    "answer": "C. Chemicals travel from one neuron to another, influencing whether a neuron will fire or not.",
+    "category": "high_school_psychology",
+    "row_idx": 5222
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5223.wav",
+    "answer": "C. internal locus of control",
+    "category": "high_school_psychology",
+    "row_idx": 5223
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5224.wav",
+    "answer": "C. unconscious conflicts",
+    "category": "high_school_psychology",
+    "row_idx": 5224
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5225.wav",
+    "answer": "C. money",
+    "category": "high_school_psychology",
+    "row_idx": 5225
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5226.wav",
+    "answer": "B. superordinate goal",
+    "category": "high_school_psychology",
+    "row_idx": 5226
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5227.wav",
+    "answer": "A. amplitude of the wave",
+    "category": "high_school_psychology",
+    "row_idx": 5227
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5228.wav",
+    "answer": "A. elevate mood and reduce pain",
+    "category": "high_school_psychology",
+    "row_idx": 5228
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5229.wav",
+    "answer": "D. I, II, and III",
+    "category": "high_school_psychology",
+    "row_idx": 5229
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5230.wav",
+    "answer": "B. satisfying needs from the next step in the hierarchy",
+    "category": "high_school_psychology",
+    "row_idx": 5230
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5231.wav",
+    "answer": "C. unconditional positive regard",
+    "category": "high_school_psychology",
+    "row_idx": 5231
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5232.wav",
+    "answer": "A. thalamus",
+    "category": "high_school_psychology",
+    "row_idx": 5232
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5233.wav",
+    "answer": "C. thalamus",
+    "category": "high_school_psychology",
+    "row_idx": 5233
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5234.wav",
+    "answer": "C. Inter-rater reliability",
+    "category": "high_school_psychology",
+    "row_idx": 5234
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5235.wav",
+    "answer": "A. intimacy vs. isolation",
+    "category": "high_school_psychology",
+    "row_idx": 5235
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5236.wav",
+    "answer": "D. When an authority figure is present, people are more likely to obey orders than to question the wisdom of the orders.",
+    "category": "high_school_psychology",
+    "row_idx": 5236
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5237.wav",
+    "answer": "A. the representativeness heuristic and the availability heuristic",
+    "category": "high_school_psychology",
+    "row_idx": 5237
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5238.wav",
+    "answer": "C. reinforced",
+    "category": "high_school_psychology",
+    "row_idx": 5238
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5239.wav",
+    "answer": "D. Auditory canal→ ossicles→ oval window→ cochlea→ auditory nerve",
+    "category": "high_school_psychology",
+    "row_idx": 5239
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5240.wav",
+    "answer": "A. the linguistic relativity hypothesis.",
+    "category": "high_school_psychology",
+    "row_idx": 5240
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5241.wav",
+    "answer": "D. Ashmed speaks louder than usual when he talks to his mother on the phone because she is hard of hearing.",
+    "category": "high_school_psychology",
+    "row_idx": 5241
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5242.wav",
+    "answer": "D. Dopamine",
+    "category": "high_school_psychology",
+    "row_idx": 5242
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5243.wav",
+    "answer": "B. males than females",
+    "category": "high_school_psychology",
+    "row_idx": 5243
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5244.wav",
+    "answer": "B. Increase the speed with which messages can be transmitted",
+    "category": "high_school_psychology",
+    "row_idx": 5244
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5245.wav",
+    "answer": "A. anger",
+    "category": "high_school_psychology",
+    "row_idx": 5245
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5246.wav",
+    "answer": "D. denial",
+    "category": "high_school_psychology",
+    "row_idx": 5246
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5247.wav",
+    "answer": "C. iris.",
+    "category": "high_school_psychology",
+    "row_idx": 5247
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5248.wav",
+    "answer": "B. confirmation bias",
+    "category": "high_school_psychology",
+    "row_idx": 5248
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5249.wav",
+    "answer": "B. white",
+    "category": "high_school_psychology",
+    "row_idx": 5249
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5250.wav",
+    "answer": "C. integrity versus despair",
+    "category": "high_school_psychology",
+    "row_idx": 5250
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5251.wav",
+    "answer": "B. dreams result from the mind's attempt to make sense of random neural activity from the brainstem",
+    "category": "high_school_psychology",
+    "row_idx": 5251
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5252.wav",
+    "answer": "A. turning their heads toward stimuli when touched on their cheeks",
+    "category": "high_school_psychology",
+    "row_idx": 5252
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5253.wav",
+    "answer": "C. be able to take another person's perspective.",
+    "category": "high_school_psychology",
+    "row_idx": 5253
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5254.wav",
+    "answer": "D. separation anxiety",
+    "category": "high_school_psychology",
+    "row_idx": 5254
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5255.wav",
+    "answer": "D. generalization",
+    "category": "high_school_psychology",
+    "row_idx": 5255
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5256.wav",
+    "answer": "A. REM sleep",
+    "category": "high_school_psychology",
+    "row_idx": 5256
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5257.wav",
+    "answer": "C. Gail has a bag.",
+    "category": "high_school_psychology",
+    "row_idx": 5257
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5258.wav",
+    "answer": "C. facilitating or inhibiting neural transmission at the synapse",
+    "category": "high_school_psychology",
+    "row_idx": 5258
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5259.wav",
+    "answer": "D. Their bloodstream continues to contain elevated levels of adrenaline.",
+    "category": "high_school_psychology",
+    "row_idx": 5259
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5260.wav",
+    "answer": "D. hearing.",
+    "category": "high_school_psychology",
+    "row_idx": 5260
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5261.wav",
+    "answer": "D. Creating a school safety and response team",
+    "category": "high_school_psychology",
+    "row_idx": 5261
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5262.wav",
+    "answer": "A. A formal professional development plan should be made and updated annually.",
+    "category": "high_school_psychology",
+    "row_idx": 5262
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5263.wav",
+    "answer": "B. schizophrenia.",
+    "category": "high_school_psychology",
+    "row_idx": 5263
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5264.wav",
+    "answer": "B. While experimenting with dogs, Pavlov discovered that once his dogs became accustomed to seeing and hearing the attendant who brought them food at mealtime, they would salivate in response to the sight and sound of the attendant.",
+    "category": "high_school_psychology",
+    "row_idx": 5264
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5265.wav",
+    "answer": "C. Attribution theory",
+    "category": "high_school_psychology",
+    "row_idx": 5265
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5266.wav",
+    "answer": "D. College professor",
+    "category": "high_school_psychology",
+    "row_idx": 5266
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5267.wav",
+    "answer": "C. dark",
+    "category": "high_school_psychology",
+    "row_idx": 5267
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5268.wav",
+    "answer": "A. helping the client experience the desired state of relaxation through hypnosis",
+    "category": "high_school_psychology",
+    "row_idx": 5268
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5269.wav",
+    "answer": "D. clap their hands",
+    "category": "high_school_psychology",
+    "row_idx": 5269
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5270.wav",
+    "answer": "B. Cones, which are specialized for color vision, require more light to be activated, whereas rods, which produce images in black, white, and gray, allow for vision in dim light.",
+    "category": "high_school_psychology",
+    "row_idx": 5270
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5271.wav",
+    "answer": "A. GAD.",
+    "category": "high_school_psychology",
+    "row_idx": 5271
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5272.wav",
+    "answer": "B. 1 in 100.",
+    "category": "high_school_psychology",
+    "row_idx": 5272
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5273.wav",
+    "answer": "A. delayed",
+    "category": "high_school_psychology",
+    "row_idx": 5273
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5274.wav",
+    "answer": "C. closure",
+    "category": "high_school_psychology",
+    "row_idx": 5274
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5275.wav",
+    "answer": "B. foot-in-the-door phenomenon",
+    "category": "high_school_psychology",
+    "row_idx": 5275
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5276.wav",
+    "answer": "C. Shaping",
+    "category": "high_school_psychology",
+    "row_idx": 5276
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5277.wav",
+    "answer": "B. recall",
+    "category": "high_school_psychology",
+    "row_idx": 5277
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5278.wav",
+    "answer": "A. Psychoanalysts focus on the unconscious mind.",
+    "category": "high_school_psychology",
+    "row_idx": 5278
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5279.wav",
+    "answer": "D. Variable ratio schedules of reinforcement are more resistant to extinction than fixed schedules.",
+    "category": "high_school_psychology",
+    "row_idx": 5279
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5280.wav",
+    "answer": "D. risk of psychological harm",
+    "category": "high_school_psychology",
+    "row_idx": 5280
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5281.wav",
+    "answer": "A. serotonin",
+    "category": "high_school_psychology",
+    "row_idx": 5281
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5282.wav",
+    "answer": "D. collective unconscious",
+    "category": "high_school_psychology",
+    "row_idx": 5282
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5283.wav",
+    "answer": "D. more neurons firing more frequently",
+    "category": "high_school_psychology",
+    "row_idx": 5283
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5284.wav",
+    "answer": "A. content validity",
+    "category": "high_school_psychology",
+    "row_idx": 5284
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5285.wav",
+    "answer": "B. 12 in females only",
+    "category": "high_school_psychology",
+    "row_idx": 5285
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5286.wav",
+    "answer": "B. role theory and dissociation theory",
+    "category": "high_school_psychology",
+    "row_idx": 5286
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5287.wav",
+    "answer": "A. -1",
+    "category": "high_school_psychology",
+    "row_idx": 5287
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5288.wav",
+    "answer": "D. chemotherapy",
+    "category": "high_school_psychology",
+    "row_idx": 5288
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5289.wav",
+    "answer": "A. People are more likely to recall information that is congruent with their prior schemas.",
+    "category": "high_school_psychology",
+    "row_idx": 5289
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5290.wav",
+    "answer": "C. hypothalamus",
+    "category": "high_school_psychology",
+    "row_idx": 5290
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5291.wav",
+    "answer": "C. Fixed-ratio",
+    "category": "high_school_psychology",
+    "row_idx": 5291
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5292.wav",
+    "answer": "B. cerebral cortex",
+    "category": "high_school_psychology",
+    "row_idx": 5292
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5293.wav",
+    "answer": "B. provide a greater capacity to evaluate students in terms of large groups of grade-level peers",
+    "category": "high_school_psychology",
+    "row_idx": 5293
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5294.wav",
+    "answer": "B. inferential statistics",
+    "category": "high_school_psychology",
+    "row_idx": 5294
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5295.wav",
+    "answer": "B. chronic pain",
+    "category": "high_school_psychology",
+    "row_idx": 5295
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5296.wav",
+    "answer": "B. the study violates ethical guidelines",
+    "category": "high_school_psychology",
+    "row_idx": 5296
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5297.wav",
+    "answer": "D. Her sample may not have been representative of the population.",
+    "category": "high_school_psychology",
+    "row_idx": 5297
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5298.wav",
+    "answer": "C. social facilitation",
+    "category": "high_school_psychology",
+    "row_idx": 5298
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5299.wav",
+    "answer": "C. functional fixedness",
+    "category": "high_school_psychology",
+    "row_idx": 5299
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5300.wav",
+    "answer": "C. cognitivists",
+    "category": "high_school_psychology",
+    "row_idx": 5300
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5301.wav",
+    "answer": "D. Meta-analysis",
+    "category": "high_school_psychology",
+    "row_idx": 5301
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5302.wav",
+    "answer": "D. traits, the environment, and behavior",
+    "category": "high_school_psychology",
+    "row_idx": 5302
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5303.wav",
+    "answer": "B. Arriving on time for work",
+    "category": "high_school_psychology",
+    "row_idx": 5303
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5304.wav",
+    "answer": "D. cognitive dissonance",
+    "category": "high_school_psychology",
+    "row_idx": 5304
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5305.wav",
+    "answer": "D. superordinate goals",
+    "category": "high_school_psychology",
+    "row_idx": 5305
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5306.wav",
+    "answer": "C. Chemicals travel from one neuron to another, influencing whether a neuron will fire or not.",
+    "category": "high_school_psychology",
+    "row_idx": 5306
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5307.wav",
+    "answer": "D. superego",
+    "category": "high_school_psychology",
+    "row_idx": 5307
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5308.wav",
+    "answer": "D. rational emotive",
+    "category": "high_school_psychology",
+    "row_idx": 5308
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5309.wav",
+    "answer": "B. the conditioned stimulus without the unconditioned stimulus",
+    "category": "high_school_psychology",
+    "row_idx": 5309
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5310.wav",
+    "answer": "B. Visual imagery",
+    "category": "high_school_psychology",
+    "row_idx": 5310
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5311.wav",
+    "answer": "D. blue",
+    "category": "high_school_psychology",
+    "row_idx": 5311
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5312.wav",
+    "answer": "A. provide additional opportunities for students to maximize their learning",
+    "category": "high_school_psychology",
+    "row_idx": 5312
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5313.wav",
+    "answer": "D. logical reasoning and systematic planning",
+    "category": "high_school_psychology",
+    "row_idx": 5313
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5314.wav",
+    "answer": "B. Reaction formation",
+    "category": "high_school_psychology",
+    "row_idx": 5314
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5315.wav",
+    "answer": "C. compliance strategy",
+    "category": "high_school_psychology",
+    "row_idx": 5315
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5316.wav",
+    "answer": "A. above average",
+    "category": "high_school_psychology",
+    "row_idx": 5316
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5317.wav",
+    "answer": "D. incentive",
+    "category": "high_school_psychology",
+    "row_idx": 5317
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5318.wav",
+    "answer": "D. modeling",
+    "category": "high_school_psychology",
+    "row_idx": 5318
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5319.wav",
+    "answer": "B. Jerome studies Latin",
+    "category": "high_school_psychology",
+    "row_idx": 5319
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5320.wav",
+    "answer": "D. grammar",
+    "category": "high_school_psychology",
+    "row_idx": 5320
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5321.wav",
+    "answer": "B. selective attention",
+    "category": "high_school_psychology",
+    "row_idx": 5321
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5322.wav",
+    "answer": "D. prefrontal cortex",
+    "category": "high_school_psychology",
+    "row_idx": 5322
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5323.wav",
+    "answer": "C. humanistic therapy",
+    "category": "high_school_psychology",
+    "row_idx": 5323
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5324.wav",
+    "answer": "C. outliers.",
+    "category": "high_school_psychology",
+    "row_idx": 5324
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5325.wav",
+    "answer": "B. mnemonic device",
+    "category": "high_school_psychology",
+    "row_idx": 5325
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5326.wav",
+    "answer": "D. omission training.",
+    "category": "high_school_psychology",
+    "row_idx": 5326
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5327.wav",
+    "answer": "D. learning",
+    "category": "high_school_psychology",
+    "row_idx": 5327
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5328.wav",
+    "answer": "C. A thirty-six-year-old man who experiences damage to his hippocampus and can't transfer information into his long-term memory",
+    "category": "high_school_psychology",
+    "row_idx": 5328
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5329.wav",
+    "answer": "A. The parasympathetic nervous system resumes control and reverses the sympathetic responses.",
+    "category": "high_school_psychology",
+    "row_idx": 5329
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5330.wav",
+    "answer": "C. a halo effect",
+    "category": "high_school_psychology",
+    "row_idx": 5330
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5331.wav",
+    "answer": "C. sympathetic nervous system",
+    "category": "high_school_psychology",
+    "row_idx": 5331
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5332.wav",
+    "answer": "C. Developmental psychologists",
+    "category": "high_school_psychology",
+    "row_idx": 5332
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5333.wav",
+    "answer": "A. humanistic",
+    "category": "high_school_psychology",
+    "row_idx": 5333
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5334.wav",
+    "answer": "D. Hallucinations",
+    "category": "high_school_psychology",
+    "row_idx": 5334
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5335.wav",
+    "answer": "B. occur less frequently",
+    "category": "high_school_psychology",
+    "row_idx": 5335
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5336.wav",
+    "answer": "A. cognitive dissonance",
+    "category": "high_school_psychology",
+    "row_idx": 5336
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5337.wav",
+    "answer": "B. depressive",
+    "category": "high_school_psychology",
+    "row_idx": 5337
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5338.wav",
+    "answer": "A. visual sensory registries",
+    "category": "high_school_psychology",
+    "row_idx": 5338
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5339.wav",
+    "answer": "A. nature versus nurture",
+    "category": "high_school_psychology",
+    "row_idx": 5339
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5340.wav",
+    "answer": "C. leading questions",
+    "category": "high_school_psychology",
+    "row_idx": 5340
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5341.wav",
+    "answer": "D. chunking",
+    "category": "high_school_psychology",
+    "row_idx": 5341
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5342.wav",
+    "answer": "D. 60",
+    "category": "high_school_psychology",
+    "row_idx": 5342
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5343.wav",
+    "answer": "A. Thematic Apperception Test",
+    "category": "high_school_psychology",
+    "row_idx": 5343
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5344.wav",
+    "answer": "C. Catharsis hypothesis",
+    "category": "high_school_psychology",
+    "row_idx": 5344
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5345.wav",
+    "answer": "D. major depressive disorder",
+    "category": "high_school_psychology",
+    "row_idx": 5345
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5346.wav",
+    "answer": "B. groupthink",
+    "category": "high_school_psychology",
+    "row_idx": 5346
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5347.wav",
+    "answer": "B. reflex",
+    "category": "high_school_psychology",
+    "row_idx": 5347
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5348.wav",
+    "answer": "D. They were unable to use binocular cues for depth perception.",
+    "category": "high_school_psychology",
+    "row_idx": 5348
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5349.wav",
+    "answer": "D. attachment",
+    "category": "high_school_psychology",
+    "row_idx": 5349
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5350.wav",
+    "answer": "C. attention deficit hyperactivity disorder",
+    "category": "high_school_psychology",
+    "row_idx": 5350
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5351.wav",
+    "answer": "D. sensory memory",
+    "category": "high_school_psychology",
+    "row_idx": 5351
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5352.wav",
+    "answer": "A. preoperational",
+    "category": "high_school_psychology",
+    "row_idx": 5352
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5353.wav",
+    "answer": "B. remembering how to tie a tie",
+    "category": "high_school_psychology",
+    "row_idx": 5353
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5354.wav",
+    "answer": "D. Introductive speech",
+    "category": "high_school_psychology",
+    "row_idx": 5354
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5355.wav",
+    "answer": "A. the color of the paper",
+    "category": "high_school_psychology",
+    "row_idx": 5355
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5356.wav",
+    "answer": "D. I and II only",
+    "category": "high_school_psychology",
+    "row_idx": 5356
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5357.wav",
+    "answer": "B. situational",
+    "category": "high_school_psychology",
+    "row_idx": 5357
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5358.wav",
+    "answer": "D. trait",
+    "category": "high_school_psychology",
+    "row_idx": 5358
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5359.wav",
+    "answer": "C. set point theory",
+    "category": "high_school_psychology",
+    "row_idx": 5359
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5360.wav",
+    "answer": "D. flat affect",
+    "category": "high_school_psychology",
+    "row_idx": 5360
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5361.wav",
+    "answer": "A. Duty to warn and protect",
+    "category": "high_school_psychology",
+    "row_idx": 5361
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5362.wav",
+    "answer": "D. approach-approach",
+    "category": "high_school_psychology",
+    "row_idx": 5362
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5363.wav",
+    "answer": "B. dopamine",
+    "category": "high_school_psychology",
+    "row_idx": 5363
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5364.wav",
+    "answer": "A. Maria, a 16-year-old Caucasian female, who is an A student and talented musician, but who feels that her life is out of control",
+    "category": "high_school_psychology",
+    "row_idx": 5364
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5365.wav",
+    "answer": "D. gate-control theory",
+    "category": "high_school_psychology",
+    "row_idx": 5365
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5366.wav",
+    "answer": "C. Depressed individuals hold a negative view of themselves, the world, and their futures.",
+    "category": "high_school_psychology",
+    "row_idx": 5366
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5367.wav",
+    "answer": "B. functional fixedness",
+    "category": "high_school_psychology",
+    "row_idx": 5367
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5368.wav",
+    "answer": "D. myelin",
+    "category": "high_school_psychology",
+    "row_idx": 5368
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5369.wav",
+    "answer": "A. divergent thinking",
+    "category": "high_school_psychology",
+    "row_idx": 5369
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5370.wav",
+    "answer": "D. A test can be reliable but not valid.",
+    "category": "high_school_psychology",
+    "row_idx": 5370
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5371.wav",
+    "answer": "B. hypochondriasis",
+    "category": "high_school_psychology",
+    "row_idx": 5371
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5372.wav",
+    "answer": "D. reticular formation",
+    "category": "high_school_psychology",
+    "row_idx": 5372
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5373.wav",
+    "answer": "D. Authoritative",
+    "category": "high_school_psychology",
+    "row_idx": 5373
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5374.wav",
+    "answer": "D. cones",
+    "category": "high_school_psychology",
+    "row_idx": 5374
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5375.wav",
+    "answer": "B. double blind study",
+    "category": "high_school_psychology",
+    "row_idx": 5375
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5376.wav",
+    "answer": "D. audience",
+    "category": "high_school_psychology",
+    "row_idx": 5376
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5377.wav",
+    "answer": "B. a token economy",
+    "category": "high_school_psychology",
+    "row_idx": 5377
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5378.wav",
+    "answer": "D. cerebellum",
+    "category": "high_school_psychology",
+    "row_idx": 5378
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5379.wav",
+    "answer": "D. Systems approach",
+    "category": "high_school_psychology",
+    "row_idx": 5379
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5380.wav",
+    "answer": "A. surprise",
+    "category": "high_school_psychology",
+    "row_idx": 5380
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5381.wav",
+    "answer": "C. Philosophy",
+    "category": "high_school_psychology",
+    "row_idx": 5381
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5382.wav",
+    "answer": "B. A newborn gosling will \"attach\" to the first moving object it sees, usually its mother.",
+    "category": "high_school_psychology",
+    "row_idx": 5382
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5383.wav",
+    "answer": "D. Kezia is very full after eating dinner but decides to order the strawberry cheesecake anyway.",
+    "category": "high_school_psychology",
+    "row_idx": 5383
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5384.wav",
+    "answer": "B. Experiments isolate the effects of independent variables on dependent variables.",
+    "category": "high_school_psychology",
+    "row_idx": 5384
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5385.wav",
+    "answer": "D. Difference threshold",
+    "category": "high_school_psychology",
+    "row_idx": 5385
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5386.wav",
+    "answer": "B. evolutionary",
+    "category": "high_school_psychology",
+    "row_idx": 5386
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5387.wav",
+    "answer": "A. limbic system",
+    "category": "high_school_psychology",
+    "row_idx": 5387
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5388.wav",
+    "answer": "B. Mode",
+    "category": "high_school_psychology",
+    "row_idx": 5388
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5389.wav",
+    "answer": "C. social loafing",
+    "category": "high_school_psychology",
+    "row_idx": 5389
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5390.wav",
+    "answer": "A. psychoanalysis",
+    "category": "high_school_psychology",
+    "row_idx": 5390
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5391.wav",
+    "answer": "D. shape constancy",
+    "category": "high_school_psychology",
+    "row_idx": 5391
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5392.wav",
+    "answer": "B. Classical conditioning involves pairing stimuli, and operant conditioning involves pairing a response with a stimulus.",
+    "category": "high_school_psychology",
+    "row_idx": 5392
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5393.wav",
+    "answer": "B. secondary",
+    "category": "high_school_psychology",
+    "row_idx": 5393
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5394.wav",
+    "answer": "C. Homeostasis",
+    "category": "high_school_psychology",
+    "row_idx": 5394
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5395.wav",
+    "answer": "B. \"It's the law.\"",
+    "category": "high_school_psychology",
+    "row_idx": 5395
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5396.wav",
+    "answer": "A. antisocial personality disorder",
+    "category": "high_school_psychology",
+    "row_idx": 5396
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5397.wav",
+    "answer": "D. agoraphobia",
+    "category": "high_school_psychology",
+    "row_idx": 5397
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5398.wav",
+    "answer": "C. cognitive dissonance",
+    "category": "high_school_psychology",
+    "row_idx": 5398
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5399.wav",
+    "answer": "C. B. F. Skinner",
+    "category": "high_school_psychology",
+    "row_idx": 5399
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5400.wav",
+    "answer": "B. crystallized intelligence",
+    "category": "high_school_psychology",
+    "row_idx": 5400
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5401.wav",
+    "answer": "D. stable sources of individual differences that characterize an individual, based on an interaction of nature and nurture",
+    "category": "high_school_psychology",
+    "row_idx": 5401
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5402.wav",
+    "answer": "A. self-efficacy",
+    "category": "high_school_psychology",
+    "row_idx": 5402
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5403.wav",
+    "answer": "D. aptitude test.",
+    "category": "high_school_psychology",
+    "row_idx": 5403
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5404.wav",
+    "answer": "B. four legs and a seat.",
+    "category": "high_school_psychology",
+    "row_idx": 5404
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5405.wav",
+    "answer": "B. semantic memory",
+    "category": "high_school_psychology",
+    "row_idx": 5405
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5406.wav",
+    "answer": "A. categorical variable",
+    "category": "high_school_psychology",
+    "row_idx": 5406
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5407.wav",
+    "answer": "B. semantic memory",
+    "category": "high_school_psychology",
+    "row_idx": 5407
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5408.wav",
+    "answer": "A. the purpose of behavioral acts",
+    "category": "high_school_psychology",
+    "row_idx": 5408
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5409.wav",
+    "answer": "A. language",
+    "category": "high_school_psychology",
+    "row_idx": 5409
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5410.wav",
+    "answer": "C. Japanese",
+    "category": "high_school_psychology",
+    "row_idx": 5410
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5411.wav",
+    "answer": "B. It has an all-or-none quality: it either happens, or it does not.",
+    "category": "high_school_psychology",
+    "row_idx": 5411
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5412.wav",
+    "answer": "A. continuous",
+    "category": "high_school_psychology",
+    "row_idx": 5412
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5413.wav",
+    "answer": "D. systematic desensitization",
+    "category": "high_school_psychology",
+    "row_idx": 5413
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5414.wav",
+    "answer": "A. naturalistic observation",
+    "category": "high_school_psychology",
+    "row_idx": 5414
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5415.wav",
+    "answer": "B. Carl Jung",
+    "category": "high_school_psychology",
+    "row_idx": 5415
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5416.wav",
+    "answer": "D. No matter how many participants, the writer's statement is not justified.",
+    "category": "high_school_psychology",
+    "row_idx": 5416
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5417.wav",
+    "answer": "B. The degree to which the school interest inventory score raises the multiple correlation when it is included as a predictor variable of first-year high school GPA",
+    "category": "high_school_psychology",
+    "row_idx": 5417
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5418.wav",
+    "answer": "D. left temporal",
+    "category": "high_school_psychology",
+    "row_idx": 5418
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5419.wav",
+    "answer": "B. facial expressions",
+    "category": "high_school_psychology",
+    "row_idx": 5419
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5420.wav",
+    "answer": "D. black teenagers are superior to white teenagers",
+    "category": "high_school_psychology",
+    "row_idx": 5420
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5421.wav",
+    "answer": "D. compulsive",
+    "category": "high_school_psychology",
+    "row_idx": 5421
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5422.wav",
+    "answer": "D. language determines the way we think",
+    "category": "high_school_psychology",
+    "row_idx": 5422
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5423.wav",
+    "answer": "D. License",
+    "category": "high_school_psychology",
+    "row_idx": 5423
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5424.wav",
+    "answer": "B. trait",
+    "category": "high_school_psychology",
+    "row_idx": 5424
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5425.wav",
+    "answer": "D. intrinsic and extrinsic motivation",
+    "category": "high_school_psychology",
+    "row_idx": 5425
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5426.wav",
+    "answer": "B. mere-exposure effect",
+    "category": "high_school_psychology",
+    "row_idx": 5426
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5427.wav",
+    "answer": "C. 130",
+    "category": "high_school_psychology",
+    "row_idx": 5427
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5428.wav",
+    "answer": "D. sign up for an upper-level undergraduate course in which he will have to work hard to succeed and will learn new things.",
+    "category": "high_school_psychology",
+    "row_idx": 5428
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5429.wav",
+    "answer": "D. traditional subjects and methods.",
+    "category": "high_school_psychology",
+    "row_idx": 5429
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5430.wav",
+    "answer": "D. PET",
+    "category": "high_school_psychology",
+    "row_idx": 5430
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5431.wav",
+    "answer": "D. electrical stimulation",
+    "category": "high_school_psychology",
+    "row_idx": 5431
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5432.wav",
+    "answer": "A. cell body",
+    "category": "high_school_psychology",
+    "row_idx": 5432
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5433.wav",
+    "answer": "B. Alzheimer's disease",
+    "category": "high_school_psychology",
+    "row_idx": 5433
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5434.wav",
+    "answer": "B. a compulsion",
+    "category": "high_school_psychology",
+    "row_idx": 5434
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5435.wav",
+    "answer": "D. thalamus",
+    "category": "high_school_psychology",
+    "row_idx": 5435
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5436.wav",
+    "answer": "C. overgeneralization",
+    "category": "high_school_psychology",
+    "row_idx": 5436
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5437.wav",
+    "answer": "D. muscles and joints of the skeleton",
+    "category": "high_school_psychology",
+    "row_idx": 5437
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5438.wav",
+    "answer": "D. intrinsic motivation",
+    "category": "high_school_psychology",
+    "row_idx": 5438
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5439.wav",
+    "answer": "C. delta waves.",
+    "category": "high_school_psychology",
+    "row_idx": 5439
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5440.wav",
+    "answer": "A. MRI",
+    "category": "high_school_psychology",
+    "row_idx": 5440
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5441.wav",
+    "answer": "B. cranial nerves, spinal nerves, autonomic ganglia",
+    "category": "high_school_psychology",
+    "row_idx": 5441
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5442.wav",
+    "answer": "B. The rats raised in Group I will have forebrains that weigh less than those of the rats raised in Group II.",
+    "category": "high_school_psychology",
+    "row_idx": 5442
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5443.wav",
+    "answer": "A. acetylcholine",
+    "category": "high_school_psychology",
+    "row_idx": 5443
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5444.wav",
+    "answer": "D. group polarization",
+    "category": "high_school_psychology",
+    "row_idx": 5444
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5445.wav",
+    "answer": "D. sodium ions into the axon",
+    "category": "high_school_psychology",
+    "row_idx": 5445
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5446.wav",
+    "answer": "A. the Big Five",
+    "category": "high_school_psychology",
+    "row_idx": 5446
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5447.wav",
+    "answer": "C. responsible",
+    "category": "high_school_psychology",
+    "row_idx": 5447
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5448.wav",
+    "answer": "A. constructing reality out of their own experiences",
+    "category": "high_school_psychology",
+    "row_idx": 5448
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5449.wav",
+    "answer": "C. self-actualization needs",
+    "category": "high_school_psychology",
+    "row_idx": 5449
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5450.wav",
+    "answer": "A. dissociation",
+    "category": "high_school_psychology",
+    "row_idx": 5450
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5451.wav",
+    "answer": "D. superego",
+    "category": "high_school_psychology",
+    "row_idx": 5451
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5452.wav",
+    "answer": "D. environments",
+    "category": "high_school_psychology",
+    "row_idx": 5452
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5453.wav",
+    "answer": "B. It was one of the first well-documented examples of a specific brain area being associated with a set of physical and emotional changes.",
+    "category": "high_school_psychology",
+    "row_idx": 5453
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5454.wav",
+    "answer": "C. accounts for sociocultural and adaptive behavior in the process of identifying skills and abilities",
+    "category": "high_school_psychology",
+    "row_idx": 5454
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5455.wav",
+    "answer": "D. Sensory adaptation",
+    "category": "high_school_psychology",
+    "row_idx": 5455
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5456.wav",
+    "answer": "B. systematic desensitization",
+    "category": "high_school_psychology",
+    "row_idx": 5456
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5457.wav",
+    "answer": "B. the fundamental attribution error",
+    "category": "high_school_psychology",
+    "row_idx": 5457
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5458.wav",
+    "answer": "B. sympathetic nervous system",
+    "category": "high_school_psychology",
+    "row_idx": 5458
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5459.wav",
+    "answer": "B. modeling.",
+    "category": "high_school_psychology",
+    "row_idx": 5459
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5460.wav",
+    "answer": "C. Parkinson's disease",
+    "category": "high_school_psychology",
+    "row_idx": 5460
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5461.wav",
+    "answer": "C. hormones released in the womb",
+    "category": "high_school_psychology",
+    "row_idx": 5461
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5462.wav",
+    "answer": "D. morpheme",
+    "category": "high_school_psychology",
+    "row_idx": 5462
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5463.wav",
+    "answer": "D. Diffusion of responsibility",
+    "category": "high_school_psychology",
+    "row_idx": 5463
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5464.wav",
+    "answer": "D. egocentrism",
+    "category": "high_school_psychology",
+    "row_idx": 5464
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5465.wav",
+    "answer": "C. median",
+    "category": "high_school_psychology",
+    "row_idx": 5465
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5466.wav",
+    "answer": "C. identify the origin of a sound.",
+    "category": "high_school_psychology",
+    "row_idx": 5466
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5467.wav",
+    "answer": "B. external validity",
+    "category": "high_school_psychology",
+    "row_idx": 5467
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5468.wav",
+    "answer": "B. inductive reasoning",
+    "category": "high_school_psychology",
+    "row_idx": 5468
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5469.wav",
+    "answer": "A. He founded the first psychological laboratory in the late nineteenth century.",
+    "category": "high_school_psychology",
+    "row_idx": 5469
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5470.wav",
+    "answer": "A. cerebellum",
+    "category": "high_school_psychology",
+    "row_idx": 5470
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5471.wav",
+    "answer": "C. divergent thinking",
+    "category": "high_school_psychology",
+    "row_idx": 5471
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5472.wav",
+    "answer": "D. timbre",
+    "category": "high_school_psychology",
+    "row_idx": 5472
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5473.wav",
+    "answer": "D. omission training",
+    "category": "high_school_psychology",
+    "row_idx": 5473
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5474.wav",
+    "answer": "D. Gender",
+    "category": "high_school_psychology",
+    "row_idx": 5474
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5475.wav",
+    "answer": "C. mental age/chronological age × 100",
+    "category": "high_school_psychology",
+    "row_idx": 5475
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5476.wav",
+    "answer": "B. cross-sectional research",
+    "category": "high_school_psychology",
+    "row_idx": 5476
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5477.wav",
+    "answer": "B. circadian rhythms.",
+    "category": "high_school_psychology",
+    "row_idx": 5477
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5478.wav",
+    "answer": "B. a conditioned stimulus",
+    "category": "high_school_psychology",
+    "row_idx": 5478
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5479.wav",
+    "answer": "B. random sampling",
+    "category": "high_school_psychology",
+    "row_idx": 5479
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5480.wav",
+    "answer": "C. achievement",
+    "category": "high_school_psychology",
+    "row_idx": 5480
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5481.wav",
+    "answer": "A. delay between the CS and the UCS is too long",
+    "category": "high_school_psychology",
+    "row_idx": 5481
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5482.wav",
+    "answer": "A. nomothetic",
+    "category": "high_school_psychology",
+    "row_idx": 5482
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5483.wav",
+    "answer": "C. not realizing how cold the pool is after you are under the water for a few minutes",
+    "category": "high_school_psychology",
+    "row_idx": 5483
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5484.wav",
+    "answer": "B. the mind-body problem",
+    "category": "high_school_psychology",
+    "row_idx": 5484
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5485.wav",
+    "answer": "D. Providing acceleration for gifted students, especially within the areas of their interests and skills",
+    "category": "high_school_psychology",
+    "row_idx": 5485
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5486.wav",
+    "answer": "D. the reciprocity norm",
+    "category": "high_school_psychology",
+    "row_idx": 5486
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5487.wav",
+    "answer": "C. place",
+    "category": "high_school_psychology",
+    "row_idx": 5487
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5488.wav",
+    "answer": "D. sight",
+    "category": "high_school_psychology",
+    "row_idx": 5488
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5489.wav",
+    "answer": "A. relative deprivation",
+    "category": "high_school_psychology",
+    "row_idx": 5489
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5490.wav",
+    "answer": "C. Broca's area",
+    "category": "high_school_psychology",
+    "row_idx": 5490
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5491.wav",
+    "answer": "C. an external locus of control",
+    "category": "high_school_psychology",
+    "row_idx": 5491
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5492.wav",
+    "answer": "D. it is important for people to voice dissent.",
+    "category": "high_school_psychology",
+    "row_idx": 5492
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5493.wav",
+    "answer": "D. narcissistic personality disorder",
+    "category": "high_school_psychology",
+    "row_idx": 5493
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5494.wav",
+    "answer": "B. absolute threshold",
+    "category": "high_school_psychology",
+    "row_idx": 5494
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5495.wav",
+    "answer": "D. The retina",
+    "category": "high_school_psychology",
+    "row_idx": 5495
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5496.wav",
+    "answer": "D. reflex",
+    "category": "high_school_psychology",
+    "row_idx": 5496
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5497.wav",
+    "answer": "A. receptor, afferent neuron, interneuron, efferent neuron, effector",
+    "category": "high_school_psychology",
+    "row_idx": 5497
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5498.wav",
+    "answer": "D. attitudinal coherence",
+    "category": "high_school_psychology",
+    "row_idx": 5498
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5499.wav",
+    "answer": "B. DSM-5",
+    "category": "high_school_psychology",
+    "row_idx": 5499
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5500.wav",
+    "answer": "B. they are not soluble in water",
+    "category": "high_school_psychology",
+    "row_idx": 5500
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5501.wav",
+    "answer": "C. amplitude",
+    "category": "high_school_psychology",
+    "row_idx": 5501
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5502.wav",
+    "answer": "D. Anthropologists",
+    "category": "high_school_psychology",
+    "row_idx": 5502
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5503.wav",
+    "answer": "D. longitudinal research",
+    "category": "high_school_psychology",
+    "row_idx": 5503
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5504.wav",
+    "answer": "A. the importance of physical contact to development.",
+    "category": "high_school_psychology",
+    "row_idx": 5504
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5505.wav",
+    "answer": "B. uncover unconscious thoughts and feelings",
+    "category": "high_school_psychology",
+    "row_idx": 5505
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5506.wav",
+    "answer": "C. transference",
+    "category": "high_school_psychology",
+    "row_idx": 5506
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5507.wav",
+    "answer": "A. fluid intelligence",
+    "category": "high_school_psychology",
+    "row_idx": 5507
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5508.wav",
+    "answer": "D. tests for which a person's performance can be compared with a pilot group",
+    "category": "high_school_psychology",
+    "row_idx": 5508
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5509.wav",
+    "answer": "B. People's personality traits are overwhelmingly positive and goal-directed.",
+    "category": "high_school_psychology",
+    "row_idx": 5509
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5510.wav",
+    "answer": "C. flashbulb memory",
+    "category": "high_school_psychology",
+    "row_idx": 5510
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5511.wav",
+    "answer": "C. cognitive",
+    "category": "high_school_psychology",
+    "row_idx": 5511
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5512.wav",
+    "answer": "C. the brain organizes and interprets sensations",
+    "category": "high_school_psychology",
+    "row_idx": 5512
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5513.wav",
+    "answer": "B. Crystallized intelligence",
+    "category": "high_school_psychology",
+    "row_idx": 5513
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5514.wav",
+    "answer": "D. the mind is very active, but the body is in a state of paralysis",
+    "category": "high_school_psychology",
+    "row_idx": 5514
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5515.wav",
+    "answer": "D. 95",
+    "category": "high_school_psychology",
+    "row_idx": 5515
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5516.wav",
+    "answer": "A. A man slaps his wife because he is angry that she made hamburgers for dinner again.",
+    "category": "high_school_psychology",
+    "row_idx": 5516
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5517.wav",
+    "answer": "C. perceptual constancy",
+    "category": "high_school_psychology",
+    "row_idx": 5517
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5518.wav",
+    "answer": "D. dissociative disorder",
+    "category": "high_school_psychology",
+    "row_idx": 5518
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5519.wav",
+    "answer": "B. An enduring change in an organism's behavior based on experience",
+    "category": "high_school_psychology",
+    "row_idx": 5519
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5520.wav",
+    "answer": "B. psychiatrist",
+    "category": "high_school_psychology",
+    "row_idx": 5520
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5521.wav",
+    "answer": "D. correlation",
+    "category": "high_school_psychology",
+    "row_idx": 5521
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5522.wav",
+    "answer": "C. Down syndrome",
+    "category": "high_school_psychology",
+    "row_idx": 5522
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5523.wav",
+    "answer": "D. Researchers can exercise greater control over experiments than in naturalistic observation.",
+    "category": "high_school_psychology",
+    "row_idx": 5523
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5524.wav",
+    "answer": "A. Jim and Tim will have very similar IQs.",
+    "category": "high_school_psychology",
+    "row_idx": 5524
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5525.wav",
+    "answer": "D. A combination of psychological changes and our cognitive interpretations combine to produce our emotional experiences.",
+    "category": "high_school_psychology",
+    "row_idx": 5525
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5526.wav",
+    "answer": "C. 6 months",
+    "category": "high_school_psychology",
+    "row_idx": 5526
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5527.wav",
+    "answer": "B. had learned by experience in crawling to perceive depth",
+    "category": "high_school_psychology",
+    "row_idx": 5527
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5528.wav",
+    "answer": "B. optic chiasm.",
+    "category": "high_school_psychology",
+    "row_idx": 5528
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5529.wav",
+    "answer": "D. intensity of the new stimulus and that of the stimulus already present",
+    "category": "high_school_psychology",
+    "row_idx": 5529
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5530.wav",
+    "answer": "C. The psychologist is testing the students in the two schools at two different times.",
+    "category": "high_school_psychology",
+    "row_idx": 5530
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5531.wav",
+    "answer": "C. The dogs (subjects) were presented with food (UCS) while also being presented with the sights and sounds of the presenter (CS). After a time, the dogs salivated in response to the presenter (CR).",
+    "category": "high_school_psychology",
+    "row_idx": 5531
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5532.wav",
+    "answer": "B. openness",
+    "category": "high_school_psychology",
+    "row_idx": 5532
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5533.wav",
+    "answer": "D. Sleep apnea",
+    "category": "high_school_psychology",
+    "row_idx": 5533
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5534.wav",
+    "answer": "B. inferential statistics",
+    "category": "high_school_psychology",
+    "row_idx": 5534
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5535.wav",
+    "answer": "C. archetypes",
+    "category": "high_school_psychology",
+    "row_idx": 5535
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5536.wav",
+    "answer": "D. Changes in behavior over time",
+    "category": "high_school_psychology",
+    "row_idx": 5536
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5537.wav",
+    "answer": "A. Occipital",
+    "category": "high_school_psychology",
+    "row_idx": 5537
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5538.wav",
+    "answer": "D. the research must be conducted as a double-blind study",
+    "category": "high_school_psychology",
+    "row_idx": 5538
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5539.wav",
+    "answer": "A. semantic features",
+    "category": "high_school_psychology",
+    "row_idx": 5539
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5540.wav",
+    "answer": "D. Humanist Carl Rogers",
+    "category": "high_school_psychology",
+    "row_idx": 5540
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5541.wav",
+    "answer": "D. confirmation bias may influence clinicians' views and treatments of mental patients.",
+    "category": "high_school_psychology",
+    "row_idx": 5541
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5542.wav",
+    "answer": "C. industrial/organizational",
+    "category": "high_school_psychology",
+    "row_idx": 5542
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5543.wav",
+    "answer": "C. types of energy they transduce",
+    "category": "high_school_psychology",
+    "row_idx": 5543
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5544.wav",
+    "answer": "C. retrieval failure",
+    "category": "high_school_psychology",
+    "row_idx": 5544
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5545.wav",
+    "answer": "C. might have been due to chance",
+    "category": "high_school_psychology",
+    "row_idx": 5545
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5546.wav",
+    "answer": "D. causes of all mental disorders",
+    "category": "high_school_psychology",
+    "row_idx": 5546
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5547.wav",
+    "answer": "A. consciousness",
+    "category": "high_school_psychology",
+    "row_idx": 5547
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5548.wav",
+    "answer": "D. itch",
+    "category": "high_school_psychology",
+    "row_idx": 5548
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5549.wav",
+    "answer": "B. authoritative",
+    "category": "high_school_psychology",
+    "row_idx": 5549
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5550.wav",
+    "answer": "D. Implementing a class-wide behavior management plan, such as a responsecost raffle.",
+    "category": "high_school_psychology",
+    "row_idx": 5550
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5551.wav",
+    "answer": "C. not going to lecture classes, reading the review book, and watching \"Discovering Psychology\"",
+    "category": "high_school_psychology",
+    "row_idx": 5551
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5552.wav",
+    "answer": "B. II only",
+    "category": "high_school_psychology",
+    "row_idx": 5552
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5553.wav",
+    "answer": "B. an approach-avoidance conflict.",
+    "category": "high_school_psychology",
+    "row_idx": 5553
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5554.wav",
+    "answer": "C. Wundt set up a laboratory and focused on empirical evidence that could be replicated.",
+    "category": "high_school_psychology",
+    "row_idx": 5554
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5555.wav",
+    "answer": "D. Psychoanalytic",
+    "category": "high_school_psychology",
+    "row_idx": 5555
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5556.wav",
+    "answer": "D. have a low absolute threshold for light.",
+    "category": "high_school_psychology",
+    "row_idx": 5556
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5557.wav",
+    "answer": "D. sociocultural",
+    "category": "high_school_psychology",
+    "row_idx": 5557
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5558.wav",
+    "answer": "D. deindividuation",
+    "category": "high_school_psychology",
+    "row_idx": 5558
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5559.wav",
+    "answer": "D. Punishments decrease the frequency of a behavior and negative reinforcements increase the frequency of a behavior.",
+    "category": "high_school_psychology",
+    "row_idx": 5559
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5560.wav",
+    "answer": "C. phallic stage.",
+    "category": "high_school_psychology",
+    "row_idx": 5560
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5561.wav",
+    "answer": "B. displacement",
+    "category": "high_school_psychology",
+    "row_idx": 5561
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5562.wav",
+    "answer": "C. influencing patients by controlling the consequences of their actions",
+    "category": "high_school_psychology",
+    "row_idx": 5562
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5563.wav",
+    "answer": "D. devised a prototypical normative assessment for infants and young children",
+    "category": "high_school_psychology",
+    "row_idx": 5563
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5564.wav",
+    "answer": "B. The neural connections to the primary visual cortex are not fully connected.",
+    "category": "high_school_psychology",
+    "row_idx": 5564
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5565.wav",
+    "answer": "D. existential therapy",
+    "category": "high_school_psychology",
+    "row_idx": 5565
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5566.wav",
+    "answer": "C. the local community college and distant community colleges",
+    "category": "high_school_psychology",
+    "row_idx": 5566
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5567.wav",
+    "answer": "D. medulla",
+    "category": "high_school_psychology",
+    "row_idx": 5567
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5568.wav",
+    "answer": "D. insight",
+    "category": "high_school_psychology",
+    "row_idx": 5568
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5569.wav",
+    "answer": "D. eclectic.",
+    "category": "high_school_psychology",
+    "row_idx": 5569
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5570.wav",
+    "answer": "A. with which \"mother\" the bottle of milk is placed",
+    "category": "high_school_psychology",
+    "row_idx": 5570
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5571.wav",
+    "answer": "A. The self-fulfilling prophecy",
+    "category": "high_school_psychology",
+    "row_idx": 5571
+  },
+  {
+    "audio_path": "data/mmlu_psychology/5572.wav",
+    "answer": "D. The results indicate that the test has low test-retest reliability.",
+    "category": "high_school_psychology",
+    "row_idx": 5572
+  }
+]

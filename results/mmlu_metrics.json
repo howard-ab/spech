@@ -1,0 +1,9 @@
+{
+  "accuracy": 0.4672727272727273,
+  "correct": 257,
+  "evaluated": 550,
+  "total": 550,
+  "category": "high_school_psychology",
+  "full_subset": true,
+  "completed": true
+}
