@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+checkpoint/
+.hf_cache/
+.jupyter-prefix/
+*.log
